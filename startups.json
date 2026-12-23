@@ -1,0 +1,272 @@
+[
+ {
+  "name": "Quadra 700 startup chime",
+  "maker": "Apple",
+  "year": "1991",
+  "made_by": "Jim Reekes",
+  "sound": "A big two-handed C major chord",
+  "known_for": "It went into the build after Reekes was told no, by his account.",
+  "source_url": "https://99percentinvisible.org/episode/the-sizzle/transcript"
+ },
+ {
+  "name": "Windows 3.1 ta-da",
+  "maker": "Microsoft",
+  "year": "1992",
+  "made_by": "",
+  "sound": "A ta-da flourish",
+  "known_for": "The first proper Windows startup sound.",
+  "source_url": "https://20k.org/episodes/tadaitswindows"
+ },
+ {
+  "name": "PlayStation startup sound",
+  "maker": "Sony",
+  "year": "1994",
+  "made_by": "Takafumi Fujisawa",
+  "sound": "A quiet opening, rich strings, then twinkling perfect fourths",
+  "known_for": "It confirms that the hardware works and the disc has been read.",
+  "source_url": "https://blog.playstation.com/2019/12/05/how-takafumi-fujisawa-created-the-original-playstations-startup-sound/"
+ },
+ {
+  "name": "Windows 95 startup sound",
+  "maker": "Microsoft",
+  "year": "1995",
+  "made_by": "Brian Eno",
+  "sound": "A short startup chime",
+  "known_for": "Added to the National Recording Registry in 2025.",
+  "source_url": "https://blogs.loc.gov/loc/2025/04/take-a-fast-car-to-the-2025-national-recording-registry/"
+ },
+ {
+  "name": "Windows NT 4.0 startup sound",
+  "maker": "Microsoft",
+  "year": "1996",
+  "made_by": "Matthew Felton",
+  "sound": "Very synthetic, with a wide stereo mix",
+  "known_for": "Designed by a Microsoft engineer.",
+  "source_url": "https://20k.org/episodes/tadaitswindows"
+ },
+ {
+  "name": "Current Mac startup chime",
+  "maker": "Apple",
+  "year": "1998",
+  "made_by": "Jim Reekes",
+  "sound": "A single sustained chord",
+  "known_for": "Left out of the 2016 MacBook Pro and restored in 2020.",
+  "source_url": "https://fastcompany.com/91388968/these-ten-most-memorable-sound-effects-history-tech"
+ },
+ {
+  "name": "GameCube startup sound",
+  "maker": "Nintendo",
+  "year": "2001",
+  "made_by": "",
+  "sound": "A xylophone jingle",
+  "known_for": "Holding Z swaps it for a squeaky toy and a child's laugh.",
+  "source_url": "https://kotaku.com/nintendo-gamecube-easter-egg-squeaks-1851179613"
+ },
+ {
+  "name": "Xbox startup sound",
+  "maker": "Microsoft",
+  "year": "2001",
+  "made_by": "Brian Schmidt",
+  "sound": "Filter sweep, thunder, cannon and glockenspiel over about eight seconds",
+  "known_for": "Built in about 25 KB of memory.",
+  "source_url": "https://gamedeveloper.com/audio/designing-the-boot-sound-for-the-original-xbox"
+ },
+ {
+  "name": "Xbox 360 startup sound",
+  "maker": "Microsoft",
+  "year": "2005",
+  "made_by": "Michael Sweet with Audiobrain",
+  "sound": "Layered sound design ending on an inhaled breath",
+  "known_for": "The closing breath is also the console's sonic signature.",
+  "source_url": "https://www.audiobrain.com/xbox-360-press-release"
+ },
+ {
+  "name": "Windows Vista startup sound",
+  "maker": "Microsoft",
+  "year": "2006",
+  "made_by": "Robert Fripp and Steve Ball",
+  "sound": "Four chords in four seconds",
+  "known_for": "The rhythm follows the words Windows Vista.",
+  "source_url": "https://www.cbsnews.com/news/how-microsoft-chose-new-windows-sounds"
+ },
+ {
+  "name": "Windows 11 startup sound",
+  "maker": "Microsoft",
+  "year": "2021",
+  "made_by": "Phi Bui, with Josh Cain and Savoy Schuler",
+  "sound": "A version called Petals, meant to suggest a small idea blooming",
+  "known_for": "It returned partly to help visually impaired users.",
+  "source_url": "https://www.20k.org/episodes/windowslogonwav"
+ },
+ {
+  "name": "Apple II power-on beep",
+  "maker": "Apple",
+  "year": "",
+  "made_by": "",
+  "sound": "A short beep",
+  "known_for": "It told the user the machine was alive.",
+  "source_url": "https://makezine.com/article/technology/computers-mobile/boot-beep-the-story-of-the-macs-boo"
+ },
+ {
+  "name": "BBC Micro switch-on beep",
+  "maker": "Acorn / BBC",
+  "year": "",
+  "made_by": "",
+  "sound": "A short beep, with the caps lock light coming on",
+  "known_for": "The user guide told owners to expect it.",
+  "source_url": "https://rk.nvg.ntnu.no/bbc/doc/BBCUserGuide-1.00.pdf"
+ },
+ {
+  "name": "IBM PC self-test beep",
+  "maker": "IBM",
+  "year": "",
+  "made_by": "",
+  "sound": "One short beep when the self-test ends normally; one long and one short for a system board fault",
+  "known_for": "The beep pattern pointed to the failed part.",
+  "source_url": "https://www.minuszerodegrees.net/hms/HMS%20-%206280087%20-%205150_5160_5155%20-%20Start%20MAP.pdf"
+ },
+ {
+  "name": "Original Macintosh startup sound",
+  "maker": "Apple",
+  "year": "",
+  "made_by": "Charlie Kellner (idea) and Andy Hertzfeld (code)",
+  "sound": "A square wave smoothed by repeated averaging until it levels out",
+  "known_for": "It stayed in use until the Macintosh II in 1987.",
+  "source_url": "https://www.mactrast.com/2012/08/amazing-apple-anecdote-the-evolution-of-the-boot-chime/amp/"
+ },
+ {
+  "name": "Macintosh II startup sound",
+  "maker": "Apple",
+  "year": "",
+  "made_by": "",
+  "sound": "A chord Reekes called a \"tri-tone\"",
+  "known_for": "Jim Reekes disliked it enough to replace it.",
+  "source_url": "https://www.20k.org/episodes/letitbeep"
+ },
+ {
+  "name": "First Power Macintosh startup sound",
+  "maker": "Apple",
+  "year": "",
+  "made_by": "Stanley Jordan (guitar)",
+  "sound": "A guitar strum",
+  "known_for": "It came between Reekes's chime and that chime's return.",
+  "source_url": "https://musicthing.blogspot.com/2005/05/tiny-music-makers-pt-4-mac-startup.html"
+ },
+ {
+  "name": "Windows 98 startup sound",
+  "maker": "Microsoft",
+  "year": "",
+  "made_by": "Ken Kato",
+  "sound": "Bright, layered and sparkly",
+  "known_for": "Chosen in a contest among about 20 sound designers.",
+  "source_url": "https://20k.org/episodes/tadaitswindows"
+ },
+ {
+  "name": "Windows 2000 and Me startup sound",
+  "maker": "Microsoft",
+  "year": "",
+  "made_by": "Steven Ray Allen",
+  "sound": "Piano, strings, French horns and a subtle female voice",
+  "known_for": "Written with MIDI samples, then recorded mostly with live players.",
+  "source_url": "https://20k.org/episodes/tadaitswindows"
+ },
+ {
+  "name": "Windows XP startup sound",
+  "maker": "Microsoft",
+  "year": "",
+  "made_by": "Bill Brown, with Tom Ozanich",
+  "sound": "Orchestral chimes with added sound design",
+  "known_for": "Recorded with the Seattle Symphony.",
+  "source_url": "https://20k.org/episodes/tadaitswindows"
+ },
+ {
+  "name": "Windows 8 startup sound (unused)",
+  "maker": "Microsoft",
+  "year": "",
+  "made_by": "Matthew Bennett",
+  "sound": "Three notes",
+  "known_for": "The file shipped in Windows 8 but was never switched on.",
+  "source_url": "https://www.windowscentral.com/hardware/laptops/this-is-the-never-before-heard-surface-startup-sound-as-well-as-the-missing-one-for-windows-8"
+ },
+ {
+  "name": "Surface startup sound (unreleased)",
+  "maker": "Microsoft",
+  "year": "",
+  "made_by": "Matthew Bennett",
+  "sound": "The three-note Windows 8 sound with a low note added in front",
+  "known_for": "Set aside for Surface computers but never shipped.",
+  "source_url": "https://www.windowscentral.com/hardware/laptops/this-is-the-never-before-heard-surface-startup-sound-as-well-as-the-missing-one-for-windows-8"
+ },
+ {
+  "name": "Game Boy startup sound",
+  "maker": "Nintendo",
+  "year": "",
+  "made_by": "",
+  "sound": "A two-note da-ding",
+  "known_for": "It plays after the Nintendo logo scrolls into place.",
+  "source_url": "https://fastcompany.com/91388968/these-ten-most-memorable-sound-effects-history-tech"
+ },
+ {
+  "name": "Game Boy Advance startup sound",
+  "maker": "Nintendo",
+  "year": "",
+  "made_by": "",
+  "sound": "A rising glissando ending in the Game Boy chime",
+  "known_for": "It quotes the older handheld.",
+  "source_url": "https://www.digitaltrends.com/gaming/video-game-console-startup-sounds-ranked/"
+ },
+ {
+  "name": "Nintendo DS startup sound",
+  "maker": "Nintendo",
+  "year": "",
+  "made_by": "",
+  "sound": "A two-tone chime with an echo",
+  "known_for": "The echo matches the ripple of the logo.",
+  "source_url": "https://www.gamespot.com/articles/best-console-boot-up-sequences/1100-6480839/"
+ },
+ {
+  "name": "Nintendo Switch snap",
+  "maker": "Nintendo",
+  "year": "",
+  "made_by": "",
+  "sound": "A snap from a Joy-Con clicking into place",
+  "known_for": "It plays with the logo in videos and trailers.",
+  "source_url": "https://comicbook.com/gaming/news/nintendo-switch-2-subtle-change-snap-sound"
+ },
+ {
+  "name": "Sega Master System startup sound",
+  "maker": "Sega",
+  "year": "",
+  "made_by": "",
+  "sound": "A two-toned sound",
+  "known_for": "A chorus singing the company name later replaced it.",
+  "source_url": "https://www.gamespot.com/articles/best-console-boot-up-sequences/1100-6480839/"
+ },
+ {
+  "name": "Sonic the Hedgehog Sega voice",
+  "maker": "Sega",
+  "year": "",
+  "made_by": "",
+  "sound": "A voice saying the company name at the logo",
+  "known_for": "It used cartridge space freed by a cut feature, as Yuji Naka recalled.",
+  "source_url": "https://www.gamesradar.com/the-making-of-sonic-the-hedgehog"
+ },
+ {
+  "name": "Dreamcast startup sound",
+  "maker": "Sega",
+  "year": "",
+  "made_by": "Ryuichi Sakamoto",
+  "sound": "A brief atmospheric track",
+  "known_for": "It plays under a playful logo animation.",
+  "source_url": "https://www.gamespot.com/articles/best-console-boot-up-sequences/1100-6480839/"
+ },
+ {
+  "name": "PlayStation 3 startup sound",
+  "maker": "Sony",
+  "year": "",
+  "made_by": "Junior sound staff at Sony",
+  "sound": "An orchestra tuning up",
+  "known_for": "Meant to signal that something is about to start.",
+  "source_url": "https://blog.playstation.com/2019/12/05/how-takafumi-fujisawa-created-the-original-playstations-startup-sound/"
+ }
+]

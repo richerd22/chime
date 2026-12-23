@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Twenty Thousand Hertz: Ta-da! The history of Windows' classic startup sounds",
+  "url": "https://20k.org/episodes/tadaitswindows",
+  "why": "The people behind each Windows startup sound, with the sounds themselves."
+ },
+ {
+  "title": "How Takafumi Fujisawa Created the Original PlayStation's Startup Sound",
+  "url": "https://blog.playstation.com/2019/12/05/how-takafumi-fujisawa-created-the-original-playstations-startup-sound/",
+  "why": "Sony's own interview with the maker, down to the tuning."
+ },
+ {
+  "title": "Designing the Boot Sound for the Original Xbox",
+  "url": "https://gamedeveloper.com/audio/designing-the-boot-sound-for-the-original-xbox",
+  "why": "Brian Schmidt explains how he filled eight seconds with 25 KB."
+ },
+ {
+  "title": "The sound of the dialup, pictured",
+  "url": "https://www.windytan.com/2012/11/the-sound-of-dialup-pictured.html",
+  "why": "A labeled picture of every stage of a modem handshake."
+ },
+ {
+  "title": "Sonic branding: A narrative review at the intersection of art and science",
+  "url": "https://ora.ox.ac.uk/objects/uuid:a3db49b9-75e6-41c9-b31e-586b4f76b605/files/rt148fj539",
+  "why": "Charles Spence and Steve Keller survey the research, including results that failed to repeat."
+ },
+ {
+  "title": "Earcon construction guidelines from the Glasgow Multimodal Interaction Group",
+  "url": "https://www.dcs.gla.ac.uk/~stephen/earcon_guidelines.shtml",
+  "why": "Working numbers for pitch, gaps and note length from the Glasgow experiments."
+ }
+]

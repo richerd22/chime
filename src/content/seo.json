@@ -1,0 +1,80 @@
+{
+ "title": "The Chime: how short sounds work - NBC's three notes, startup chords, sonic logos, train melodies, doorbells and who owns them",
+ "description": "An independent, cited field guide to sonic logos and short sounds: bells and dinner chimes, the NBC chimes, the Mac and Windows startup sounds, the Intel and Netflix logos, station melodies and door chimes, Big Ben and the doorbell, how a two-second sound gets designed, and how a sound becomes a trademark.",
+ "paths": [
+  {
+   "who": "Makes sounds",
+   "title": "The brief",
+   "blurb": "What goes into two seconds, what the research says and who owns the result.",
+   "slugs": [
+    "design",
+    "brands",
+    "ownership"
+   ]
+  },
+  {
+   "who": "Grew up on old computers",
+   "title": "The boot",
+   "blurb": "Beeps, chords and consoles, and the people who wrote them.",
+   "slugs": [
+    "startup",
+    "design",
+    "basics"
+   ]
+  },
+  {
+   "who": "Rides the train",
+   "title": "The platform",
+   "blurb": "Station melodies, closing doors, elevators and doorbells.",
+   "slugs": [
+    "transit",
+    "doors",
+    "history"
+   ]
+  },
+  {
+   "who": "Runs a brand",
+   "title": "The mark",
+   "blurb": "What a sonic logo does, who has one and how to register it.",
+   "slugs": [
+    "basics",
+    "now",
+    "ownership"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a sonic logo?",
+   "a": "A short run of notes, sound effects or voice that brings a brand to mind, usually two to six seconds long. It's also called a sound logo, an audio logo or a mnemonic."
+  },
+  {
+   "q": "What is the difference between a sonic logo and a jingle?",
+   "a": "A jingle is a short advertising song with words and a sales pitch. A sonic logo drops the song and keeps a few notes or sounds that identify the brand."
+  },
+  {
+   "q": "What was the first sound trademark in the United States?",
+   "a": "NBC's three chimes, G, E and C, registered on April 4, 1950 for radio broadcasting. That registration expired in 1992; a separate one for television, from 1971, is still live."
+  },
+  {
+   "q": "What chord is the Mac startup chime?",
+   "a": "Jim Reekes, who made it, says he played a wide C major chord. Apple's trademark filing describes the modern version as G flat/F sharp major, about 30 cents flat."
+  },
+  {
+   "q": "Who made the Windows 95 startup sound?",
+   "a": "Brian Eno. He said he wrote more than 80 candidates for it, on a Mac."
+  },
+  {
+   "q": "What song does Big Ben play?",
+   "a": "The Westminster Quarters, which began at Great St Mary's church in Cambridge in the 1790s. Four quarter bells play the tune, and Big Ben strikes the hour."
+  },
+  {
+   "q": "Why does an elevator ding once or twice?",
+   "a": "One tone means it's going up and two mean it's going down. US accessibility standards require the signal, though a spoken announcement can take its place."
+  },
+  {
+   "q": "Why do microwaves all beep the same way?",
+   "a": "For decades nearly all of them used the same part, a piezoelectric buzzer, which gave designers little to work with beyond the pitch and length of a note."
+  }
+ ]
+}

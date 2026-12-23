@@ -1,0 +1,104 @@
+[
+ {
+  "term": "Attack",
+  "definition": "The opening instant of a sound, before it holds or fades.",
+  "section": "design",
+  "source_url": "https://link.springer.com/10.1038/s41598-020-63132-2"
+ },
+ {
+  "term": "Audio logo",
+  "definition": "Another name for a sonic logo: a very short sound that identifies a brand.",
+  "section": "design",
+  "source_url": "https://www.20k.org/episodes/xboxstartupsound"
+ },
+ {
+  "term": "Auditory icon",
+  "definition": "A familiar everyday sound used to stand for an event in a computer.",
+  "section": "design",
+  "source_url": "https://research.gold.ac.uk/id/eprint/15061"
+ },
+ {
+  "term": "Beep code",
+  "definition": "A pattern of beeps that reports a hardware fault before the screen works.",
+  "section": "startup",
+  "source_url": "https://www.techrepublic.com/article/step-by-step-deciphering-bios-beep-codes/"
+ },
+ {
+  "term": "Boot ROM",
+  "definition": "A chip holding the first code, and sometimes the first sound, a machine runs.",
+  "section": "startup",
+  "source_url": "https://gamedeveloper.com/audio/designing-the-boot-sound-for-the-original-xbox"
+ },
+ {
+  "term": "Cent",
+  "definition": "A hundredth of a semitone; Apple's chime is registered about 30 cents flat.",
+  "section": "startup",
+  "source_url": "https://www.macrumors.com/2012/12/12/apple-awarded-u-s-trademark-for-mac-startup-chime/"
+ },
+ {
+  "term": "Earcon",
+  "definition": "A short abstract musical message used in an interface.",
+  "section": "design",
+  "source_url": "https://www.dcs.gla.ac.uk/~stephen/papers/CHI93.PDF"
+ },
+ {
+  "term": "Echo suppressor",
+  "definition": "Phone network equipment that a modem's answer tone switches off.",
+  "section": "startup",
+  "source_url": "https://www.windytan.com/2012/11/the-sound-of-dialup-pictured.html"
+ },
+ {
+  "term": "Equal temperament",
+  "definition": "The standard tuning with equal semitones; the PlayStation sound starts in it.",
+  "section": "startup",
+  "source_url": "https://blog.playstation.com/2019/12/05/how-takafumi-fujisawa-created-the-original-playstations-startup-sound/"
+ },
+ {
+  "term": "Flat envelope",
+  "definition": "A sound that switches on, holds steady and switches off.",
+  "section": "design",
+  "source_url": "https://link.springer.com/10.1038/s41598-020-63132-2"
+ },
+ {
+  "term": "Handshake",
+  "definition": "The exchange of tones two modems use to agree on how to talk.",
+  "section": "startup",
+  "source_url": "https://www.windytan.com/2012/11/the-sound-of-dialup-pictured.html"
+ },
+ {
+  "term": "Harmonics",
+  "definition": "Higher frequencies above a note that let small speakers suggest its bass.",
+  "section": "design",
+  "source_url": "https://www.soundonsound.com/techniques/mixing-mobile?amp"
+ },
+ {
+  "term": "Percussive envelope",
+  "definition": "A sharp start followed by a gradual fade, as when an object is struck.",
+  "section": "design",
+  "source_url": "https://link.springer.com/10.1038/s41598-020-63132-2"
+ },
+ {
+  "term": "POST",
+  "definition": "Power-on self-test: the check a computer runs on itself at startup.",
+  "section": "startup",
+  "source_url": "https://www.techrepublic.com/article/step-by-step-deciphering-bios-beep-codes/"
+ },
+ {
+  "term": "Pure intonation",
+  "definition": "Tuning by simple ratios; the PlayStation sound drifts toward it.",
+  "section": "startup",
+  "source_url": "https://blog.playstation.com/2019/12/05/how-takafumi-fujisawa-created-the-original-playstations-startup-sound/"
+ },
+ {
+  "term": "Sosumi",
+  "definition": "The Mac alert sound Jim Reekes named during a dispute with Apple Corps.",
+  "section": "startup",
+  "source_url": "https://www.20k.org/episodes/letitbeep"
+ },
+ {
+  "term": "Square wave",
+  "definition": "A buzzy two-level waveform, the only kind the 1981 Macintosh prototype could make.",
+  "section": "startup",
+  "source_url": "https://www.mactrast.com/2012/08/amazing-apple-anecdote-the-evolution-of-the-boot-chime/amp/"
+ }
+]

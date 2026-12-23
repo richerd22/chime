@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Who composed the Windows 95 startup sound?",
+  "a": "Brian Eno. He said the brief asked for 3 1/4 seconds of music and that he wrote 84 pieces, or 83 in a later telling.",
+  "section": "startup"
+ },
+ {
+  "q": "Did Brian Eno make the Windows 95 sound on a Mac?",
+  "a": "Yes, by his own account. He told BBC radio that he wrote it on a Mac and had never used a PC.",
+  "section": "startup"
+ },
+ {
+  "q": "What chord is the Mac startup sound?",
+  "a": "Jim Reekes says he played a C major chord. Apple's trademark filing describes a slightly flat G flat/F sharp major chord.",
+  "section": "startup"
+ },
+ {
+  "q": "What does sosumi mean?",
+  "a": "It is a respelling of \"so sue me.\" Jim Reekes gave the name to a Mac alert sound during a dispute with the Beatles' company, Apple Corps.",
+  "section": "startup"
+ },
+ {
+  "q": "Why did Windows stop playing a startup sound?",
+  "a": "Jensen Harris took it out of Windows 8 because, he said, it no longer seemed modern. Windows 11 brought one back in 2021.",
+  "section": "startup"
+ },
+ {
+  "q": "How long is a sonic logo?",
+  "a": "Many run from about one to four seconds. Mastercard uses three seconds at the end of an ad and under two after a payment.",
+  "section": "design"
+ },
+ {
+  "q": "What is the difference between an earcon and an auditory icon?",
+  "a": "An earcon is an abstract musical signal. An auditory icon is an everyday sound used to stand for a computer event.",
+  "section": "design"
+ },
+ {
+  "q": "What makes a sound annoying?",
+  "a": "In one study, energy between about 2,000 and 5,000 Hz was heard as unpleasant. Tones that hold steady and stop are also rated more annoying than tones that fade like a struck bell.",
+  "section": "design"
+ }
+]

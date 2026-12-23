@@ -1,0 +1,57 @@
+# The Chime: how short sounds work - NBC's three notes, startup chords, sonic logos, train melodies, doorbells and who owns them
+
+> An independent, cited field guide to sonic logos and short sounds: bells and dinner chimes, the NBC chimes, the Mac and Windows startup sounds, the Intel and Netflix logos, station melodies and door chimes, Big Ben and the doorbell, how a two-second sound gets designed, and how a sound becomes a trademark.
+
+Independent cited field guide, 24,006 words, 392 sources, updated December 2026. Independent. Not affiliated with any company, broadcaster, transit operator or brand. General information, not legal advice.
+
+## Sections
+- [What a sound logo is](https://chime.cold.fyi/basics/): A sound logo is a brand's name said in notes, usually in two to six seconds. Its relatives include jingles, station idents, interface earcons and plain alerts, and you tell them apart by the job each one does. A few notes are enough because listeners can place familiar music from a fraction of a second.
+- [Bells before brands](https://chime.cold.fyi/history/): Short public sounds ran daily life for centuries before a company owned one. Bells, horns, bugles, whistles and gongs told people when to pray, sail, sleep, board and eat, each with a code the listener had to know. In the early 1920s, radio stations picked up the same hardware, dinner chimes included, and used it to say their own names.
+- [The NBC chimes and the sounds of radio](https://chime.cold.fyi/broadcast/): NBC's three notes, G-E-C, began as a working signal: a cue telling engineers and affiliate stations across the country that a program had ended and it was time to switch. Stations worldwide solved similar problems with bells, birds, clocks, music boxes and Beethoven. Television kept the habit and turned it into the ident.
+- [The sound of switching on](https://chime.cold.fyi/startup/): Computers first beeped at power-on to report that they were alive and had passed their own checks, because the screen wasn't always ready to say so. From the late 1980s, sound hardware turned that report into a chord, and companies began hiring musicians to write it. Microsoft dropped the sound with Windows 8 and Apple with the 2016 MacBook Pro; both have since brought it back.
+- [Deep Note, Intel and the brand sounds](https://chime.cold.fyi/brands/): A [brand sound](/sounds/) can take four days or seven months to make. THX's Deep Note is a computer program that never ran the same way twice, Intel's bong is a slogan turned into notes with the words left out, and Netflix's ta-dum starts with a wedding ring knocking on a cabinet.
+- [Trains, planes and the sound of doors closing](https://chime.cold.fyi/transit/): A transit sound gets a few seconds to reach a crowd with other things on its mind. Japan's departure melodies and the SNCF's four notes were composed with care; Montréal's door signal is a copy of a noise its trains' motors made by accident. Planes ding in code for the crew, and electric cars make noise because the rules say so.
+- [Doorbells, clocks and elevators](https://chime.cold.fyi/doors/): The tune many clocks chime was written for a Cambridge church in the 1790s and copied at Westminster. The two-note doorbell is a product of the 1930s, when makers replaced the buzzer with something people could stand. An elevator's ding is regulated in the United States, where one tone means up and two mean down.
+- [How to design two seconds](https://chime.cold.fyi/design/): A sonic logo starts with a written brief, goes through dozens or hundreds of candidates, and ends as a family of versions built around a few notes. Research backs some of the craft rules: people can place a familiar recording from a fifth of a second, sharp-then-fading tones annoy less than flat ones, and complicated melodies are easier to recognize but harder to sing.
+- [Can you own a sound?](https://chime.cold.fyi/ownership/): Yes, as a trademark, if listeners take the sound as a sign of who is behind the product. NBC's three chimes got there first in the United States in 1950, and offices from Canberra to Tokyo now register sounds too. Copyright is a poorer fit: a few notes are usually too short to count as a work.
+- [Sonic branding now](https://chime.cold.fyi/now/): A sound logo used to be the last second of a commercial. Now one might confirm a payment or tag along on a downloaded video, and a chime at a fare gate can tell a blind rider that it's open. Agencies sell whole systems of sound. Even so, people who say they recognize a wordless logo usually can't name the brand.
+
+## Tools and data
+- Sound logos and broadcast signatures: who made them and what you hear: https://chime.cold.fyi/sounds/ (data https://chime.cold.fyi/sounds.json)
+- Startup sounds: computers, consoles and phones switching on: https://chime.cold.fyi/startups/ (data https://chime.cold.fyi/startups.json)
+- Train, metro and airport chimes around the world: https://chime.cold.fyi/melodies/ (data https://chime.cold.fyi/melodies.json)
+- Sound trademarks: registered, refused and withdrawn: https://chime.cold.fyi/marks/ (data https://chime.cold.fyi/marks.json)
+- https://chime.cold.fyi/sections.json, https://chime.cold.fyi/sources.json, https://chime.cold.fyi/timeline.json
+- Everything on one page: https://chime.cold.fyi/all/
+
+## Sister guides
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

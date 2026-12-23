@@ -1,0 +1,494 @@
+[
+ {
+  "term": "808",
+  "definition": "A deep electronic bass drum sound. A distorted one is part of TikTok's sonic logo.",
+  "section": "now",
+  "source_url": "https://www.massivemusic.com/cases/tik-tok"
+ },
+ {
+  "term": "Acceptance sound",
+  "definition": "A short sound played when a payment goes through. Mastercard gave the length of its own as 1.6 seconds in 2024.",
+  "section": "now",
+  "source_url": "https://www.mastercard.com/car/en/news-and-trends/stories/2024/inside-the-science-and-success-of-sound.html"
+ },
+ {
+  "term": "Acquired distinctiveness",
+  "definition": "Proof that the public has learned to connect a sound with one source, needed in the US for commonplace sounds.",
+  "section": "ownership",
+  "source_url": "https://www.bitlaw.com/source/tmep/1202-15.html"
+ },
+ {
+  "term": "Affiliate",
+  "definition": "A local station that carries programs from a network.",
+  "section": "broadcast",
+  "source_url": "https://nbcchimes.info/nbcorigin.php"
+ },
+ {
+  "term": "Angelus",
+  "definition": "A Catholic call to prayer rung on bells morning and evening, and often at midday.",
+  "section": "history",
+  "source_url": "https://amis.mircat.org/jamis/2000_235.pdf"
+ },
+ {
+  "term": "Attack",
+  "definition": "The opening instant of a sound, before it holds or fades.",
+  "section": "design",
+  "source_url": "https://link.springer.com/10.1038/s41598-020-63132-2"
+ },
+ {
+  "term": "Audio logo",
+  "definition": "Another name for a sonic logo: a very short sound that identifies a brand.",
+  "section": "design",
+  "source_url": "https://www.20k.org/episodes/xboxstartupsound"
+ },
+ {
+  "term": "Auditory icon",
+  "definition": "An everyday sound used in an interface by analogy with a real event, such as pouring water for copying a file.",
+  "section": "basics",
+  "source_url": "https://www.ioa.org.uk/system/files/publications/WW%20GAVER%20AUDITORY%20ICONS.pdf"
+ },
+ {
+  "term": "AVAS",
+  "definition": "Acoustic vehicle alerting system: the exterior sound an electric or hybrid vehicle makes at low speed so pedestrians can hear it.",
+  "section": "transit",
+  "source_url": "https://eur-lex.europa.eu/eli/reg/2017/71/oj/eng"
+ },
+ {
+  "term": "Beating",
+  "definition": "The pulsing heard when two tones are almost, but not exactly, in tune.",
+  "section": "brands",
+  "source_url": "https://musicthing.blogspot.com/2005/05/tiny-music-makers-pt-3-thx-sound.html"
+ },
+ {
+  "term": "Beep code",
+  "definition": "A pattern of beeps that reports a hardware fault before the screen works.",
+  "section": "startup",
+  "source_url": "https://www.techrepublic.com/article/step-by-step-deciphering-bios-beep-codes/"
+ },
+ {
+  "term": "Boot ROM",
+  "definition": "A chip holding the first code, and sometimes the first sound, a machine runs.",
+  "section": "startup",
+  "source_url": "https://gamedeveloper.com/audio/designing-the-boot-sound-for-the-original-xbox"
+ },
+ {
+  "term": "Brand attribution",
+  "definition": "In testing, whether people who hear a sound can name the brand it belongs to.",
+  "section": "now",
+  "source_url": "https://marcommnews.com/largest-ever-sonic-brand-tracking-study-reveals-the-best-performing-sonic-logos-of-2025/"
+ },
+ {
+  "term": "Bumper",
+  "definition": "Music or another element marking the way into or out of a commercial break.",
+  "section": "basics",
+  "source_url": "https://live365.com/blog/glossary-of-radio-terms/"
+ },
+ {
+  "term": "Celesta",
+  "definition": "A keyboard instrument that played the Deutsche Welle interval signal.",
+  "section": "broadcast",
+  "source_url": "https://swling.com/blog/tag/deutsche-welle-interval-signal"
+ },
+ {
+  "term": "Cent",
+  "definition": "A hundredth of a semitone; Apple's chime is registered about 30 cents flat.",
+  "section": "startup",
+  "source_url": "https://www.macrumors.com/2012/12/12/apple-awarded-u-s-trademark-for-mac-startup-chime/"
+ },
+ {
+  "term": "Clone registration",
+  "definition": "A UK trademark created automatically from an EU registration on January 1, 2021.",
+  "section": "ownership",
+  "source_url": "https://www.mewburn.com/news-insights/navigating-the-sonic-maze-overcoming-the-challenges-with-registering-sound-marks-in-the-uk"
+ },
+ {
+  "term": "Consequential sound",
+  "definition": "Noise a product makes because of how it works, as opposed to a sound added on purpose.",
+  "section": "basics",
+  "source_url": "https://www.20k.org/episodes/domesticsymphony"
+ },
+ {
+  "term": "Crashing the pips",
+  "definition": "Talking over the BBC time signal.",
+  "section": "broadcast",
+  "source_url": "https://www.countrylife.co.uk/out-and-about/why-does-bbc-radio-4-broadcast-the-pips-at-the-top-of-the-hour-264125"
+ },
+ {
+  "term": "Current chopper",
+  "definition": "A device that feeds a train's motors in steps. On Montréal's MR-73 cars it produced three audible notes.",
+  "section": "transit",
+  "source_url": "https://spacing.ca/montreal/2009/10/10/metro-melody-dou-dou-dou-doomed/"
+ },
+ {
+  "term": "Deep Note",
+  "definition": "The rising computer-generated chord that identifies THX.",
+  "section": "brands",
+  "source_url": "https://www.soundandvision.com/content/finding-deep-note-story-behind-thx%E2%80%99s-infamous-sonic-swell"
+ },
+ {
+  "term": "Dinner chime",
+  "definition": "A small set of tuned plates or tubes struck to call people to a meal; Deagan's four-plate sets also reached radio studios.",
+  "section": "history",
+  "source_url": "https://nbcchimes.info/d200.php"
+ },
+ {
+  "term": "Dwell time",
+  "definition": "The time a train stands at a platform. Composer Minoru Mukaiya caps his melodies at seven seconds to fit it.",
+  "section": "transit",
+  "source_url": "https://www.thejakartapost.com/life/2018/04/10/jingle-bells-japans-unusual-station-music.html"
+ },
+ {
+  "term": "Earcon",
+  "definition": "An abstract, non-verbal audio message that tells a user something about a computer. Its meaning has to be learned.",
+  "section": "basics",
+  "source_url": "https://www.dcs.gla.ac.uk/~stephen/generalearcons/generalearcons1.shtml"
+ },
+ {
+  "term": "Echo suppressor",
+  "definition": "Phone network equipment that a modem's answer tone switches off.",
+  "section": "startup",
+  "source_url": "https://www.windytan.com/2012/11/the-sound-of-dialup-pictured.html"
+ },
+ {
+  "term": "Eight bells",
+  "definition": "The eighth half-hour strike of a ship's bell, marking the end of a standard four-hour watch.",
+  "section": "history",
+  "source_url": "https://www.mycg.uscg.mil/News/Article/3616329/eight-bells-and-all-is-well/"
+ },
+ {
+  "term": "Equal temperament",
+  "definition": "The standard tuning with equal semitones; the PlayStation sound starts in it.",
+  "section": "startup",
+  "source_url": "https://blog.playstation.com/2019/12/05/how-takafumi-fujisawa-created-the-original-playstations-startup-sound/"
+ },
+ {
+  "term": "Flat envelope",
+  "definition": "A sound that switches on, holds steady and switches off.",
+  "section": "design",
+  "source_url": "https://link.springer.com/10.1038/s41598-020-63132-2"
+ },
+ {
+  "term": "Fourth chime",
+  "definition": "An extra C after G-E-C, used by NBC to summon staff.",
+  "section": "broadcast",
+  "source_url": "https://nbcchimes.info/nbcfourth.php"
+ },
+ {
+  "term": "Frequency shift",
+  "definition": "The rise and fall of an electric car's warning tone with speed. UN Regulation 138 asks for at least 0.8 percent per km/h between 5 and 20 km/h.",
+  "section": "transit",
+  "source_url": "https://eur-lex.europa.eu/eli/reg/2017/71/oj/eng"
+ },
+ {
+  "term": "Functional",
+  "definition": "Essential to the use or purpose of a product, or affecting its cost or quality, and so not registrable as a trademark.",
+  "section": "ownership",
+  "source_url": "https://www.law.cornell.edu/supct/html/93-1577.ZO.html"
+ },
+ {
+  "term": "Gayageum",
+  "definition": "A Korean zither featured in the transfer music Seoul's subway adopted in 2023.",
+  "section": "transit",
+  "source_url": "https://www.koreatimes.co.kr/amp/lifestyle/others/20260105/seoul-subway-transfer-station-melody-gets-rearranged"
+ },
+ {
+  "term": "Graphic representation",
+  "definition": "The old EU rule that a mark must be shown on paper, abolished on October 1, 2017.",
+  "section": "ownership",
+  "source_url": "https://www.osborneclarke.com/insights/eu-trade-mark-reform-certification-marks-abolition-of-the-graphical-representation-requirement-and-more"
+ },
+ {
+  "term": "Handshake",
+  "definition": "The exchange of tones two modems use to agree on how to talk.",
+  "section": "startup",
+  "source_url": "https://www.windytan.com/2012/11/the-sound-of-dialup-pictured.html"
+ },
+ {
+  "term": "Haptics",
+  "definition": "Feedback you feel, such as a vibration. Visa's payment sound was launched with a matching one.",
+  "section": "now",
+  "source_url": "https://investor.visa.com/news/news-details/2017/See-Hear-and-Feel-the-Evolution-of-Visa-Through-Sensory-Branding/default.aspx"
+ },
+ {
+  "term": "Harmonics",
+  "definition": "Higher frequencies above a note that let small speakers suggest its bass.",
+  "section": "design",
+  "source_url": "https://www.soundonsound.com/techniques/mixing-mobile?amp"
+ },
+ {
+  "term": "Hassha merodii",
+  "definition": "Japanese for departure melody: a short tune played on a platform when a train is about to leave.",
+  "section": "transit",
+  "source_url": "https://weekly.ascii.jp/elem/000/001/089/1089767/"
+ },
+ {
+  "term": "High-low chime",
+  "definition": "A two-tone cabin sound that, on Qantas, means one crew station is calling another.",
+  "section": "transit",
+  "source_url": "https://time.com/4820003/what-in-flight-dings-mean/"
+ },
+ {
+  "term": "Inherent distinctiveness",
+  "definition": "The quality of a mark that can point to a source from the start, without evidence that the public has learned it.",
+  "section": "ownership",
+  "source_url": "https://www.bitlaw.com/source/tmep/1202-15.html"
+ },
+ {
+  "term": "Interval signal",
+  "definition": "A short tune or sound repeated between programs so listeners can find and identify a station.",
+  "section": "broadcast",
+  "source_url": "https://swling.com/blog/2011/07/between-broadcasts-exploring-interval-signals/"
+ },
+ {
+  "term": "Inverter",
+  "definition": "Electronics that turn direct current into the alternating current a motor needs. On New York's R142 cars it is the source of the notes riders hear.",
+  "section": "transit",
+  "source_url": "https://bridgeandtunnelclub.com/blog/?p=4491"
+ },
+ {
+  "term": "Jingle",
+  "definition": "A short song or tune made for advertising.",
+  "section": "basics",
+  "source_url": "https://ora.ox.ac.uk/objects/uuid:a3db49b9-75e6-41c9-b31e-586b4f76b605/files/rt148fj539"
+ },
+ {
+  "term": "Knock Brush",
+  "definition": "Slack's default alert, made from a tongue leaving the roof of the mouth and a thumb on a toothbrush.",
+  "section": "now",
+  "source_url": "https://www.cnbc.com/2021/06/06/sound-design-for-software-why-software-makes-noise-and-how-its-made.html"
+ },
+ {
+  "term": "Lanham Act",
+  "definition": "The US federal trademark law, which covers any word, name, symbol or device.",
+  "section": "ownership",
+  "source_url": "https://www.law.cornell.edu/supct/html/93-1577.ZO.html"
+ },
+ {
+  "term": "Locator tone",
+  "definition": "A quiet tick, once a second, that helps a blind pedestrian find a crossing button.",
+  "section": "now",
+  "source_url": "https://www.access-board.gov/research/prow/common-problems-aps-installation/introduction/"
+ },
+ {
+  "term": "Mnemonic",
+  "definition": "A memory aid; composer Walter Werzowa's word for a sound logo.",
+  "section": "basics",
+  "source_url": "https://www.20k.org/episodes/sonicbranding"
+ },
+ {
+  "term": "Multimedia mark",
+  "definition": "A trademark combining image and sound, filed separately from a sound mark.",
+  "section": "ownership",
+  "source_url": "https://www.gov.uk/guidance/trade-marks-manual/new-applications"
+ },
+ {
+  "term": "NetALERT",
+  "definition": "A CBS Radio system, described in 1961, that alerted stations with one to nine very short coded pulses.",
+  "section": "broadcast",
+  "source_url": "https://www.worldradiohistory.com/Archive-IRE-Transactions-Broadcast/IRE-BC-1961-08.pdf"
+ },
+ {
+  "term": "Numbers station",
+  "definition": "An unidentified shortwave broadcast that reads out groups of digits, thought to be coded messages.",
+  "section": "broadcast",
+  "source_url": "https://www.radioworld.com/?p=7196"
+ },
+ {
+  "term": "One-man operation",
+  "definition": "A train run by a driver with no conductor. On such lines JR East has replaced station-specific melodies with a standard piece.",
+  "section": "transit",
+  "source_url": "https://soranews24.com/2025/03/08/japans-train-travel-soundscape-faces-crisis-as-jr-east-axes-special-station-departure-melodies/"
+ },
+ {
+  "term": "Opposition",
+  "definition": "A formal challenge by another party to a trademark application, such as Nextel's against Motorola's chirp.",
+  "section": "ownership",
+  "source_url": "https://thettablog.blogspot.com/2009/06/precedential-no-24-ttab-finds-another.html"
+ },
+ {
+  "term": "Oscillator",
+  "definition": "A sound source that repeats a waveform; Andy Moorer ran about 30 for the Deep Note.",
+  "section": "brands",
+  "source_url": "https://musicthing.blogspot.com/2005/05/tiny-music-makers-pt-3-thx-sound.html"
+ },
+ {
+  "term": "Palate cleanser",
+  "definition": "Walter Werzowa's term for the opening sound before the four main Intel notes.",
+  "section": "brands",
+  "source_url": "https://www.20k.org/episodes/sonicbranding"
+ },
+ {
+  "term": "Percussive envelope",
+  "definition": "A sharp start followed by a gradual fade, as when an object is struck.",
+  "section": "design",
+  "source_url": "https://link.springer.com/10.1038/s41598-020-63132-2"
+ },
+ {
+  "term": "Piezoelectric buzzer",
+  "definition": "A thin vibrating membrane that for decades made the beep in nearly all microwaves.",
+  "section": "doors",
+  "source_url": "https://www.wgbh.org/news/local/2021-11-17/why-do-all-microwaves-have-the-same-beep"
+ },
+ {
+  "term": "POST",
+  "definition": "Power-on self-test: the check a computer runs on itself at startup.",
+  "section": "startup",
+  "source_url": "https://www.techrepublic.com/article/step-by-step-deciphering-bios-beep-codes/"
+ },
+ {
+  "term": "Post horn",
+  "definition": "A brass horn used by mail couriers and coaches to signal arrivals, departures and other news.",
+  "section": "history",
+  "source_url": "https://www.hmb.ch/en/museums/objects-in-the-collection/details/s/post-horn-in-bb/"
+ },
+ {
+  "term": "Principal Register",
+  "definition": "The main US trademark register, open to sounds that are arbitrary, unique or distinctive.",
+  "section": "ownership",
+  "source_url": "https://www.bitlaw.com/source/tmep/1202-15.html"
+ },
+ {
+  "term": "Pure intonation",
+  "definition": "Tuning by simple ratios; the PlayStation sound drifts toward it.",
+  "section": "startup",
+  "source_url": "https://blog.playstation.com/2019/12/05/how-takafumi-fujisawa-created-the-original-playstations-startup-sound/"
+ },
+ {
+  "term": "Quarter bells",
+  "definition": "The four smaller bells that play the tune at Westminster every 15 minutes.",
+  "section": "doors",
+  "source_url": "https://virtualtours-assets.parliament.uk/elizabeth-tower/index.html"
+ },
+ {
+  "term": "Raga",
+  "definition": "A melodic framework in Indian music; the All India Radio tune is based on Shivaranjini.",
+  "section": "broadcast",
+  "source_url": "https://qz.com/india/287319/remembering-the-jewish-refugee-who-composed-the-all-india-radio-caller-tune"
+ },
+ {
+  "term": "Rangertone",
+  "definition": "The name on the automatic NBC chimes machine built by Captain Richard H. Ranger.",
+  "section": "broadcast",
+  "source_url": "https://nbcchimes.info/nbcmech.php"
+ },
+ {
+  "term": "Secondary meaning",
+  "definition": "When the main thing a feature tells the public is who made the product.",
+  "section": "ownership",
+  "source_url": "https://www.law.cornell.edu/supct/html/93-1577.ZO.html"
+ },
+ {
+  "term": "Service mark",
+  "definition": "A trademark for services rather than goods; the NBC chimes became one in 1950.",
+  "section": "broadcast",
+  "source_url": "https://www.nexttv.com/news/legend-nbc-chimes-91621"
+ },
+ {
+  "term": "Short phrase rule",
+  "definition": "US Copyright Office practice that short musical phrases have too little authorship to be copyrighted.",
+  "section": "ownership",
+  "source_url": "https://www.copyright.gov/comp3/chap800/chap800-draft-3-15-19.pdf"
+ },
+ {
+  "term": "Solenoid",
+  "definition": "A wire coil that pulls a plunger or arm when current flows; in a door chime it throws the striker at the first tube.",
+  "section": "doors",
+  "source_url": "https://patents.google.com/patent/US2247641A/en"
+ },
+ {
+  "term": "Sonal",
+  "definition": "A French word for a short sound signal, such as the one Bernard Parmegiani made for Charles de Gaulle airport.",
+  "section": "transit",
+  "source_url": "https://ressources.ircam.fr/en/bernard-parmegiani"
+ },
+ {
+  "term": "Sonic branding",
+  "definition": "The planned use of sound to express an organization's identity wherever the public meets it.",
+  "section": "basics",
+  "source_url": "https://www.redalyc.org/journal/5115/511560299009/511560299009.pdf"
+ },
+ {
+  "term": "Sosumi",
+  "definition": "The Mac alert sound Jim Reekes named during a dispute with Apple Corps.",
+  "section": "startup",
+  "source_url": "https://www.20k.org/episodes/letitbeep"
+ },
+ {
+  "term": "Sound logo",
+  "definition": "A short run of notes, sound effects or voice that brings a brand to mind. Also called a sonic logo or audio logo.",
+  "section": "basics",
+  "source_url": "https://ora.ox.ac.uk/objects/uuid:a3db49b9-75e6-41c9-b31e-586b4f76b605/files/rt148fj539"
+ },
+ {
+  "term": "Sound mark",
+  "definition": "A trademark made up only of a sound or sounds.",
+  "section": "ownership",
+  "source_url": "https://www.gov.uk/guidance/trade-marks-manual/new-applications"
+ },
+ {
+  "term": "Soundbox",
+  "definition": "A small speaker used by shops in India that announces completed digital payments aloud.",
+  "section": "now",
+  "source_url": "https://techcrunch.com/2023/09/04/indian-fintechs-amplify-sound-box-pitches-to-woo-merchants"
+ },
+ {
+  "term": "Spectrogram",
+  "definition": "A picture of a sound's frequencies over time, rejected by the EU office for one Tarzan yell application.",
+  "section": "ownership",
+  "source_url": "https://www.pinsentmasons.com/out-law/news/outcry-over-tarzans-yell-prompts-trade-mark-clarification"
+ },
+ {
+  "term": "Square wave",
+  "definition": "A buzzy two-level waveform, the only kind the 1981 Macintosh prototype could make.",
+  "section": "startup",
+  "source_url": "https://www.mactrast.com/2012/08/amazing-apple-anecdote-the-evolution-of-the-boot-chime/amp/"
+ },
+ {
+  "term": "Static angel",
+  "definition": "HBO's audio logo, in which TV static turns into a choir.",
+  "section": "brands",
+  "source_url": "https://20k.org/episodes/hbo20"
+ },
+ {
+  "term": "Station ID",
+  "definition": "The station identification US broadcasters must give near the top of the hour.",
+  "section": "basics",
+  "source_url": "https://www1.udel.edu/nero/Radio/glossary.html"
+ },
+ {
+  "term": "Stinger",
+  "definition": "Music or an effect that punctuates the end of a radio spot. Also called a button.",
+  "section": "basics",
+  "source_url": "https://www1.udel.edu/nero/Radio/glossary.html"
+ },
+ {
+  "term": "Sweeper",
+  "definition": "A branded station jingle played between two tracks.",
+  "section": "basics",
+  "source_url": "https://live365.com/blog/glossary-of-radio-terms/"
+ },
+ {
+  "term": "The pips",
+  "definition": "The six tones of the Greenwich Time Signal; the start of the last marks the hour.",
+  "section": "broadcast",
+  "source_url": "https://www.countrylife.co.uk/out-and-about/why-does-bbc-radio-4-broadcast-the-pips-at-the-top-of-the-hour-264125"
+ },
+ {
+  "term": "Trademark Trial and Appeal Board",
+  "definition": "The USPTO tribunal, known as the TTAB, that hears refused applications and oppositions.",
+  "section": "ownership",
+  "source_url": "https://thettablog.blogspot.com/2009/03/precedential-no-4-ttab-rules-that-sound.html"
+ },
+ {
+  "term": "Westminster Quarters",
+  "definition": "The four-bell clock melody first used at Great St Mary's, Cambridge, in the 1790s and copied at Westminster. Also called the Cambridge Quarters.",
+  "section": "doors",
+  "source_url": "https://www.mtosmt.org/issues/mto.00.6.4/mto.00.6.4.harrison.html"
+ },
+ {
+  "term": "Work for hire",
+  "definition": "A piece made for a client that owns it, usually for a one-time fee.",
+  "section": "ownership",
+  "source_url": "https://www.hypebot.com/sonic-logos-branding-the-royalty-opportunity.md"
+ }
+]

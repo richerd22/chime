@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chime.cold.fyi/sitemap.xml

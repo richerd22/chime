@@ -1,0 +1,122 @@
+[
+ {
+  "q": "Which sound was the first registered as a US trademark?",
+  "options": [
+   "The MGM lion",
+   "NBC's three chimes",
+   "The Liberty Bell",
+   "Tarzan's yell"
+  ],
+  "answer": 1,
+  "why": "The registration came through on April 4, 1950. The Liberty Bell followed in 1951.",
+  "section": "ownership"
+ },
+ {
+  "q": "What makes the \"dong\" in a classic two-note doorbell?",
+  "options": [
+   "A second button",
+   "A spring",
+   "Gravity",
+   "A second battery"
+  ],
+  "answer": 2,
+  "why": "Current throws the clapper up into the first tube. When you let go, it falls onto the second.",
+  "section": "doors"
+ },
+ {
+  "q": "In a US elevator lobby, what do two dings mean?",
+  "options": [
+   "Going down",
+   "Going up",
+   "Doors closing",
+   "Out of service"
+  ],
+  "answer": 0,
+  "why": "One tone is up and two are down, so the direction can be heard as well as seen.",
+  "section": "doors"
+ },
+ {
+  "q": "On a ship, how many bells close a standard four-hour watch?",
+  "options": [
+   "Four",
+   "Six",
+   "Eight",
+   "12"
+  ],
+  "answer": 2,
+  "why": "The bell gains one stroke every half hour.",
+  "section": "history"
+ },
+ {
+  "q": "What computer did Brian Eno use to write the Windows 95 sound?",
+  "options": [
+   "A Windows PC",
+   "A Mac",
+   "An Amiga",
+   "An Atari ST"
+  ],
+  "answer": 1,
+  "why": "By his own account, he wrote it on a Mac.",
+  "section": "startup"
+ },
+ {
+  "q": "What does the Mac alert name \"Sosumi\" sound like when you say it aloud?",
+  "options": [
+   "So soon, me",
+   "So sue me",
+   "So, assume me",
+   "Sushi for me"
+  ],
+  "answer": 1,
+  "why": "Jim Reekes named it during a dispute with Apple Corps, the Beatles' company.",
+  "section": "startup"
+ },
+ {
+  "q": "How long did Windows Vista's four-second startup sound take to make?",
+  "options": [
+   "Two days",
+   "Six weeks",
+   "18 months",
+   "Five years"
+  ],
+  "answer": 2,
+  "why": "That covered a full set of 45 sounds.",
+  "section": "startup"
+ },
+ {
+  "q": "What everyday object is in Netflix's \"ta-dum\"?",
+  "options": [
+   "A wedding ring",
+   "A door knocker",
+   "A wine glass",
+   "A typewriter"
+  ],
+  "answer": 0,
+  "why": "Lon Bender knocked his ring on a cabinet, then thickened it with an anvil and muted hits.",
+  "section": "design"
+ },
+ {
+  "q": "Where did the Westminster chime tune start out?",
+  "options": [
+   "Vienna",
+   "A church in Cambridge",
+   "The Royal Albert Hall",
+   "A Boston clock factory"
+  ],
+  "answer": 1,
+  "why": "It was written for the clock at Great St Mary's in the 1790s and copied at Westminster.",
+  "section": "doors"
+ },
+ {
+  "q": "What is an earcon?",
+  "options": [
+   "A hearing test",
+   "An abstract sound that carries a message from a machine",
+   "A tiny speaker",
+   "A recording of a real object"
+  ],
+  "answer": 1,
+  "why": "Listeners have to learn it. A borrowed real-world noise is called an auditory icon.",
+  "section": "basics"
+ }
+]

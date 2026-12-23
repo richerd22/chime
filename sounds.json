@@ -1,0 +1,308 @@
+[
+ {
+  "name": "WSB chimes",
+  "owner": "WSB Atlanta (US)",
+  "year": "1922",
+  "made_by": "Lambdin Kay",
+  "sound": "F-sharp, A, D on a Deagan dinner chime, the opening of Over There",
+  "known_for": "One of several claimed ancestors of the NBC chimes",
+  "source_url": "https://nbcchimes.info/radiochimes.php"
+ },
+ {
+  "name": "Greenwich Time Signal (the pips)",
+  "owner": "BBC and Royal Observatory (UK)",
+  "year": "1924",
+  "made_by": "Frank Dyson and John Reith",
+  "sound": "Six tones one second apart; the last is half a second long",
+  "known_for": "Marks the exact hour on BBC radio",
+  "source_url": "https://www.countrylife.co.uk/out-and-about/why-does-bbc-radio-4-broadcast-the-pips-at-the-top-of-the-hour-264125"
+ },
+ {
+  "name": "Mirag pause clock",
+  "owner": "Mitteldeutsche Rundfunk AG, Leipzig (Germany)",
+  "year": "1924",
+  "made_by": "Station staff",
+  "sound": "Ticking alarm clock, 240 ticks a minute",
+  "known_for": "Filled silences between programs",
+  "source_url": "https://www.bpb.de/themen/zeit-kulturgeschichte/sound-des-jahrhunderts/209790/hallo-hallo-hier-radio/"
+ },
+ {
+  "name": "MGM lion roar",
+  "owner": "MGM (US)",
+  "year": "1928",
+  "made_by": "Jackie the lion",
+  "sound": "Recorded lion roar",
+  "known_for": "First heard with White Shadows in the South Seas",
+  "source_url": "https://www.smithsonianmag.com/smart-news/mgms-first-lion-didnt-roar-180962852/"
+ },
+ {
+  "name": "NBC chimes",
+  "owner": "NBC (US)",
+  "year": "1929",
+  "made_by": "Credited to Phillips Carlin, Ernest La Prade and Oscar Hanson",
+  "sound": "Three chime notes, G-E-C",
+  "known_for": "Program signal, registered as a service mark in 1950",
+  "source_url": "https://nationalradioclub.org/articles/nbc.txt"
+ },
+ {
+  "name": "Radio Moscow signal",
+  "owner": "Radio Moscow (USSR)",
+  "year": "1930s",
+  "made_by": "Isaak Dunaevskii",
+  "sound": "Melody of Song of the Motherland",
+  "known_for": "From the 1935 film Circus; unofficial anthem until 1943",
+  "source_url": "https://soviethistory.msu.edu/1943/new-national-anthem/1943-new-national-anthem-music/song-of-the-motherland-1935/"
+ },
+ {
+  "name": "NBC fourth chime",
+  "owner": "NBC (US)",
+  "year": "1933",
+  "made_by": "System set up by memo from William Burke Miller",
+  "sound": "G-E-C with the C struck again",
+  "known_for": "Staff emergency call, later a news alert",
+  "source_url": "https://nbcchimes.info/nbcfourth.php"
+ },
+ {
+  "name": "20th Century Fox fanfare",
+  "owner": "20th Century Fox, now 20th Century Studios (US)",
+  "year": "1933",
+  "made_by": "Alfred Newman",
+  "sound": "Studio fanfare, extended for CinemaScope from 1953",
+  "known_for": "Opened Star Wars in 1977",
+  "source_url": "https://filmstories.co.uk/?p=12258"
+ },
+ {
+  "name": "All India Radio tune",
+  "owner": "All India Radio",
+  "year": "1936",
+  "made_by": "Walter Kaufmann",
+  "sound": "Melody based on raga Shivaranjini",
+  "known_for": "Written by a refugee who was the network's director of music",
+  "source_url": "https://qz.com/india/287319/remembering-the-jewish-refugee-who-composed-the-all-india-radio-caller-tune"
+ },
+ {
+  "name": "V for Victory signal",
+  "owner": "BBC German Service (UK)",
+  "year": "1941",
+  "made_by": "",
+  "sound": "Morse V, short-short-short-long, on timpani",
+  "known_for": "Wartime signal, June 28, 1941, to May 8, 1945",
+  "source_url": "https://www.bpb.de/themen/zeit-kulturgeschichte/sound-des-jahrhunderts/209790/hallo-hallo-hier-radio/"
+ },
+ {
+  "name": "Lilliburlero",
+  "owner": "BBC overseas services (UK)",
+  "year": "1943",
+  "made_by": "Traditional tune",
+  "sound": "Old jig",
+  "known_for": "Played 17 times a day on the World Service in 1998",
+  "source_url": "https://archive.spectator.co.uk/article/28th-november-1998/74/radio"
+ },
+ {
+  "name": "Eurovision anthem",
+  "owner": "European Broadcasting Union",
+  "year": "1954",
+  "made_by": "Marc-Antoine Charpentier",
+  "sound": "First eight bars of the prelude to the Te Deum, H. 146",
+  "known_for": "Introduces Eurovision broadcasts",
+  "source_url": "https://rism.info/in_the_news/2021/05/12/charpentier-12-points.html"
+ },
+ {
+  "name": "Tagesschau fanfare",
+  "owner": "ARD (Germany)",
+  "year": "1956",
+  "made_by": "Hans Carste",
+  "sound": "Closing bars of the Hammond-Fantasie",
+  "known_for": "Opens the evening news",
+  "source_url": "https://www.berliner-zeitung.de/article/hans-zimmer-komponiert-neue-tagesschau-melodie-nach-56-jahren-54328"
+ },
+ {
+  "name": "Jornal Nacional theme",
+  "owner": "TV Globo (Brazil)",
+  "year": "1969",
+  "made_by": "Frank DeVol",
+  "sound": "15-second edit of the film track The Fuzz",
+  "known_for": "Found on an LP on the day of the premiere, by one executive's account",
+  "source_url": "https://www.correio24horas.com.br/em-alta/de-hollywood-ao-jornal-nacional-a-historia-inesperada-por-tras-da-vinheta-mais-famosa-da-tv-brasileira-1125"
+ },
+ {
+  "name": "Channel 4 theme",
+  "owner": "Channel 4 (UK)",
+  "year": "1982",
+  "made_by": "David Dundas",
+  "sound": "Four notes, A-G-C-A",
+  "known_for": "Subject of the 1985 case Lawson v. Dundas",
+  "source_url": "https://blogs.law.gwu.edu/mcir/?p=5917"
+ },
+ {
+  "name": "Deep Note",
+  "owner": "THX (US)",
+  "year": "1983",
+  "made_by": "James \"Andy\" Moorer",
+  "sound": "Computer-generated voices gliding from a cluster to a wide chord",
+  "known_for": "Introduced with Return of the Jedi",
+  "source_url": "https://ccrma.stanford.edu/~ge/artfuldesign/stuff/samples/thx.pdf"
+ },
+ {
+  "name": "SportsCenter notes",
+  "owner": "ESPN (US)",
+  "year": "1989",
+  "made_by": "John Colby",
+  "sound": "Six musical notes",
+  "known_for": "Sports news program signature",
+  "source_url": "https://www.espn.com/blog/playbook/trending/post/_/id/7798/meet-the-composer-of-sportscenter-theme"
+ },
+ {
+  "name": "Static angel",
+  "owner": "HBO (US)",
+  "year": "1990s",
+  "made_by": "Team led by Bruce Richmond",
+  "sound": "TV static, drone and synthesized choir",
+  "known_for": "Audio logo for HBO original content",
+  "source_url": "https://www.20k.org/episodes/itsnottvitshbo"
+ },
+ {
+  "name": "Nokia tune",
+  "owner": "Nokia (Finland)",
+  "year": "1992",
+  "made_by": "Francisco Tárrega",
+  "sound": "Bars 13 to 16 of the guitar piece Gran Vals",
+  "known_for": "Default ringtone on Nokia phones",
+  "source_url": "https://www.classicfm.com/composers/tarrega/nokia-theme-tune-origins"
+ },
+ {
+  "name": "Intel bong",
+  "owner": "Intel (US)",
+  "year": "1994",
+  "made_by": "Walter Werzowa",
+  "sound": "Five notes, D-flat, D-flat, G-flat, D-flat, A-flat, in about three seconds",
+  "known_for": "Built on the syllables of Intel Inside",
+  "source_url": "https://www.siliconvalleywatcher.com/20-year-anniversary-of-intel-bong----innovative-marketing-drove-billions-in-chip-sales/"
+ },
+ {
+  "name": "Audi heartbeat",
+  "owner": "Audi (Germany)",
+  "year": "1996",
+  "made_by": "2010 version: Klangerfinder and S12",
+  "sound": "Human heartbeat with synthetic sounds",
+  "known_for": "Reworked in 2010",
+  "source_url": "https://www.dexigner.com/news/21107"
+ },
+ {
+  "name": "BBC News theme",
+  "owner": "BBC (UK)",
+  "year": "1999",
+  "made_by": "David Lowe",
+  "sound": "Electronic theme built around the radio pips",
+  "known_for": "Music for BBC television news programs",
+  "source_url": "https://www.classical-music.com/articles/what-music-used-tv-news-programmes"
+ },
+ {
+  "name": "Telekom sound logo",
+  "owner": "Deutsche Telekom (Germany)",
+  "year": "1999",
+  "made_by": "Lance Massey",
+  "sound": "Five-tone sequence",
+  "known_for": "Modernized for its 20th anniversary; one book dates it 1990",
+  "source_url": "https://red-dot.org/project/telekom-new-sound-identity-49407"
+ },
+ {
+  "name": "I'm Lovin' It melody",
+  "owner": "McDonald's (US)",
+  "year": "2003",
+  "made_by": "Tom Batoy and Franco Tortora",
+  "sound": "Short sung melody",
+  "known_for": "Came out of a contest among 14 agencies",
+  "source_url": "https://www.20k.org/episodes/imlovinit"
+ },
+ {
+  "name": "Ta-dum",
+  "owner": "Netflix (US)",
+  "year": "2015",
+  "made_by": "Lon Bender and Charlie Campagna",
+  "sound": "Knocks, a slowed anvil and a reversed guitar, four seconds",
+  "known_for": "Netflix sound logo; a longer cinema version is by Hans Zimmer",
+  "source_url": "https://www.20k.org/episodes/netflix"
+ },
+ {
+  "name": "Mastercard melody",
+  "owner": "Mastercard (US)",
+  "year": "2019",
+  "made_by": "Mike Shinoda and others",
+  "sound": "30-second melody with 3-second and 1.6-second versions",
+  "known_for": "Short version plays when a payment is made",
+  "source_url": "https://www.mastercard.com/global/en/news-and-trends/stories/2024/inside-the-science-and-success-of-sound.html"
+ },
+ {
+  "name": "TikTok sound logo",
+  "owner": "TikTok",
+  "year": "2023",
+  "made_by": "MassiveMusic",
+  "sound": "808 kick and an ascending E major seventh chord",
+  "known_for": "A dog bark from an early version was left in",
+  "source_url": "https://www.20k.org/episodes/tiktoksboombling"
+ },
+ {
+  "name": "Vatican Radio jingles",
+  "owner": "Vatican Radio",
+  "year": "2026",
+  "made_by": "Marcello Filotei; historic version by Alberico Vitalini on a theme by Jan Kunc",
+  "sound": "Reworkings of Christus Vincit",
+  "known_for": "Introduced for the station's 95th anniversary",
+  "source_url": "https://www.vaticannews.va/en/vatican-city/news/2026-02/vatican-radio-celebrates-95-years-with-a-new-sound-identity.print.html"
+ },
+ {
+  "name": "B-B-C",
+  "owner": "BBC (UK)",
+  "year": "",
+  "made_by": "",
+  "sound": "Three notes, B-B-C",
+  "known_for": "Assigned to the World Service for Africa and other services; heard in March 2026",
+  "source_url": "https://swling.com/blog/2026/04/bbc-interval-signals-then-and-now"
+ },
+ {
+  "name": "Deutsche Welle interval signal",
+  "owner": "Deutsche Welle (Germany)",
+  "year": "",
+  "made_by": "Ludwig van Beethoven",
+  "sound": "Melody from Fidelio on celesta",
+  "known_for": "Signature tune of a station on shortwave from May 3, 1953",
+  "source_url": "https://swling.com/blog/tag/deutsche-welle-interval-signal"
+ },
+ {
+  "name": "Dun-dun",
+  "owner": "Law & Order (US)",
+  "year": "",
+  "made_by": "Mike Post and Danny Lux",
+  "sound": "Layered samples including a jail door, an anvil and stamping feet",
+  "known_for": "Marks changes of scene",
+  "source_url": "https://www.yahoo.com/entertainment/law-order-mike-post-bluegrass-131557974.html"
+ },
+ {
+  "name": "Bow Bells",
+  "owner": "BBC (UK)",
+  "year": "In use by 1935",
+  "made_by": "",
+  "sound": "Church bells of Bow",
+  "known_for": "Interval signal of the Empire service, later taken up by the home stations",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/periodicals/RADREC19350315.2.13.1"
+ },
+ {
+  "name": "Radio Australia signal",
+  "owner": "Radio Australia",
+  "year": "In use by 1948",
+  "made_by": "Traditional tune",
+  "sound": "Waltzing Matilda followed by a kookaburra laugh",
+  "known_for": "Station identification on shortwave",
+  "source_url": "https://dynamic-rsnz.natlib.govt.nz/periodicals/NZLIST19480305.2.28"
+ },
+ {
+  "name": "Radio New Zealand bellbird",
+  "owner": "Radio New Zealand International",
+  "year": "In use by 2014",
+  "made_by": "A bellbird",
+  "sound": "Bird call",
+  "known_for": "The international service's identification signal",
+  "source_url": "https://www.rnz.co.nz/national/programmes/birds-on-morning-report/audio/2584672/radio-new-zealand-international&"
+ }
+]

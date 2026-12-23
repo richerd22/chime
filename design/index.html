@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to design two seconds | The Chime</title><meta name="description" content="A sonic logo starts with a written brief, goes through dozens or hundreds of candidates, and ends as a family of versions built around a few notes. Research backs some of the craft rules: people can place a familiar recording from a fifth of a second, sharp-then-fading tones annoy less than flat one"><link rel="canonical" href="https://chime.cold.fyi/design/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#dfe8df"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="How to design two seconds | The Chime"><meta property="og:description" content="A sonic logo starts with a written brief, goes through dozens or hundreds of candidates, and ends as a family of versions built around a few notes. Research backs some of the craft rules: people can place a familiar recording from a fifth of a second, sharp-then-fading tones annoy less than flat one"><meta property="og:url" content="https://chime.cold.fyi/design/">
+<meta property="og:image" content="https://chime.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/limelight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('chime-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to design two seconds", "description": "A sonic logo starts with a written brief, goes through dozens or hundreds of candidates, and ends as a family of versions built around a few notes. Research backs some of the craft rules: people can place a familiar recording from a fifth of a second, sharp-then-fading tones annoy less than flat one", "url": "https://chime.cold.fyi/design/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://chime.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Chime: how sound logos work", "url": "https://chime.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Chime", "item": "https://chime.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "How to design two seconds", "item": "https://chime.cold.fyi/design/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long is a sonic logo?", "acceptedAnswer": {"@type": "Answer", "text": "Many run from about one to four seconds. Mastercard uses three seconds at the end of an ad and under two after a payment."}}, {"@type": "Question", "name": "What is the difference between an earcon and an auditory icon?", "acceptedAnswer": {"@type": "Answer", "text": "An earcon is an abstract musical signal. An auditory icon is an everyday sound used to stand for a computer event."}}, {"@type": "Question", "name": "What makes a sound annoying?", "acceptedAnswer": {"@type": "Answer", "text": "In one study, energy between about 2,000 and 5,000 Hz was heard as unpleasant. Tones that hold steady and stop are also rated more annoying than tones that fade like a struck bell."}}]}</script><style>@font-face{font-family:'Limelight';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/limelight-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}/* The Chime: a 1930s dinner chime - polished brass bars on walnut, bottle green and eau de nil, deco lettering. The hub's instrument writes a sound logo of up to five notes. */
+:root{
+  color-scheme:light;
+  --bg:#dfe8df; --paper:#eff4ec; --paper2:#cbd8cb; --ink:#10261f; --muted:#48605a; --line:rgba(16,38,31,.17); --beam:#8a5a00; --beam-ink:#fff8e6; --red:#8a5a00; --blue:#1f6a58; --link:#75490a; --hl:#f3dd9a; --glow:rgba(0,0,0,0); --case:#0e2a24; --case2:#163a32; --etch:#b9cbbb; --gold:#c9962c;
+  --f-display:"Limelight","Broadway","Didot",Georgia,serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#0b1c18; --paper:#11271f; --paper2:#1a342b; --ink:#e8f0e2; --muted:#9bb3a5; --line:rgba(232,240,226,.14); --beam:#e6b84f; --beam-ink:#1c1303; --red:#e6b84f; --blue:#8fd0b9; --link:#f0c96e; --hl:#3d3110; --glow:rgba(0,0,0,0); --case:#071411; --case2:#0f241e; --etch:#a9bba9; --gold:#e6b84f}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#0b1c18; --paper:#11271f; --paper2:#1a342b; --ink:#e8f0e2; --muted:#9bb3a5; --line:rgba(232,240,226,.14); --beam:#e6b84f; --beam-ink:#1c1303; --red:#e6b84f; --blue:#8fd0b9; --link:#f0c96e; --hl:#3d3110; --glow:rgba(0,0,0,0); --case:#071411; --case2:#0f241e; --etch:#a9bba9; --gold:#e6b84f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.4rem,11.5vw,8rem)/.92 var(--f-display);letter-spacing:-.01em;text-transform:none;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cbox{max-width:32rem;width:100%;margin:0 auto;position:relative;padding:1.5rem 1.3rem 1.3rem;border-radius:14px;background:repeating-linear-gradient(92deg,rgba(0,0,0,.10) 0 2px,transparent 2px 9px),linear-gradient(170deg,#7b4a29,#4f2c17 70%);box-shadow:inset 0 2px 0 rgba(255,225,180,.28),inset 0 -5px 0 rgba(0,0,0,.3),0 24px 48px rgba(0,0,0,.34)}
+.dc-rail{position:absolute;left:1.3rem;right:1.3rem;top:2.35rem;height:3px;background:#f2dfb8;opacity:.75;border-radius:2px}
+.dc-bars{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.3vw,9px);height:clamp(13rem,40vw,16rem);align-items:start}
+.dc-b{height:var(--h);min-width:0;border:0;padding:0 0 .6rem;border-radius:7px;cursor:pointer;position:relative;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(90deg,#8d651c,#f7dc90 26%,#e2b246 52%,#a87820 84%,#7d5716);box-shadow:0 7px 12px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.6);transform-origin:50% 10%;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.dc-b i{position:absolute;top:.62rem;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:#3c2210;box-shadow:inset 0 1px 2px #000}
+.dc-b span{font:400 1.12rem/1 var(--f-display);color:#3c2210}
+.dc-b:focus-visible,.dc-k:focus-visible,.dc-v:focus-visible{outline:3px solid #fff8e6;outline-offset:2px}
+.dc-b.hit{animation:ring .5s ease-out}
+@keyframes ring{0%{filter:brightness(1.5);transform:translateY(3px)}20%{transform:rotate(1.3deg)}45%{transform:rotate(-1deg)}70%{transform:rotate(.5deg)}100%{filter:none;transform:none}}
+.dc-card{margin-top:1.1rem;background:#0e2a24;border-radius:6px;padding:.7rem .8rem .75rem;box-shadow:inset 0 2px 8px rgba(0,0,0,.55)}
+#dc-cv{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:520/120}
+#dc-txt{margin:.45rem 0 0;font:400 .84rem/1.3 var(--f-mono);color:#cfe3d4;min-height:1.1rem}
+.dc-voices{display:grid;grid-template-columns:repeat(4,1fr);margin-top:.8rem;border:2px solid #f2dfb8;border-radius:6px;overflow:hidden}
+.dc-v{border:0;border-left:1px solid rgba(242,223,184,.45);background:transparent;color:#f2dfb8;font:600 .74rem/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;min-height:2.75rem;padding:.4rem .2rem;cursor:pointer}
+.dc-v:first-child{border-left:0}.dc-v[aria-pressed="true"]{background:#f2dfb8;color:#3c2210}
+.dc-keys{display:grid;grid-template-columns:1fr auto;gap:.6rem;margin-top:.7rem}
+.dc-k{font:600 .78rem/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;min-height:3rem;padding:.8rem 1.2rem;border-radius:6px;border:2px solid #f2dfb8;background:transparent;color:#f2dfb8;cursor:pointer}
+.dc-play{background:#e6b84f;border-color:#e6b84f;color:#2a1808}
+.dc-k:disabled{opacity:.45;cursor:default}
+@media (prefers-reduced-motion:reduce){.dc-b.hit{animation:none;filter:brightness(1.3)}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.6rem/1.05 var(--f-display);text-transform:none}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.2rem/1.15 var(--f-display);text-transform:none;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.5rem,3.8vw,2.5rem)/1.1 var(--f-display);text-transform:none;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.4rem/1.15 var(--f-display);text-transform:none;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(var(--beam),var(--beam)),linear-gradient(var(--gold),var(--gold));background-repeat:no-repeat;background-size:100% 10px,100% 5px;background-position:0 100%,0 calc(100% - 10px);padding-bottom:3.4rem}
+
+/* the dark panels keep bright brass in both themes */
+.mast,.tracks,.mod,.foot{--beam:#e6b84f;--beam-ink:#1c1303;--link:#f0c96e;--red:#e6b84f}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Chime</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">What a sound logo is</span><span class="td">7 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">Bells before brands</span><span class="td">12 min</span></a></li><li><a href="/broadcast/"><span class="tn">03</span><span class="tt">The NBC chimes and the sounds of radio</span><span class="td">9 min</span></a></li><li><a href="/startup/"><span class="tn">04</span><span class="tt">The sound of switching on</span><span class="td">13 min</span></a></li><li><a href="/brands/"><span class="tn">05</span><span class="tt">Deep Note, Intel and the brand sounds</span><span class="td">12 min</span></a></li><li><a href="/transit/"><span class="tn">06</span><span class="tt">Trains, planes and the sound of doors closing</span><span class="td">13 min</span></a></li><li><a href="/doors/"><span class="tn">07</span><span class="tt">Doorbells, clocks and elevators</span><span class="td">8 min</span></a></li><li><a href="/design/" aria-current=page class=on><span class="tn">08</span><span class="tt">How to design two seconds</span><span class="td">9 min</span></a></li><li><a href="/ownership/"><span class="tn">09</span><span class="tt">Can you own a sound?</span><span class="td">13 min</span></a></li><li><a href="/now/"><span class="tn">10</span><span class="tt">Sonic branding now</span><span class="td">8 min</span></a></li><li><a href="/sounds/"><span class="tn">DB</span><span class="tt">Sound logos</span><span class="td"></span></a></li><li><a href="/startups/"><span class="tn">DB</span><span class="tt">Startup sounds</span><span class="td"></span></a></li><li><a href="/melodies/"><span class="tn">DB</span><span class="tt">Transit chimes</span><span class="td"></span></a></li><li><a href="/marks/"><span class="tn">DB</span><span class="tt">Sound trademarks</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">08</span> · about 9 min · updated December 2026</p>
+<h1>How to design two seconds</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#how-do-you-make-a-sonic-logo">How do you make a sonic logo?</a></li><li><a href="#what-goes-into-the-brief">What goes into the brief?</a></li><li><a href="#how-long-should-a-sonic-logo-be">How long should a sonic logo be?</a></li><li><a href="#how-many-notes-should-it-have-and-which-ones">How many notes should it have, and which ones?</a></li><li><a href="#does-a-familiar-sound-make-people-choose-a-brand">Does a familiar sound make people choose a brand?</a></li><li><a href="#why-are-some-sounds-so-annoying">Why are some sounds so annoying?</a></li><li><a href="#how-do-you-make-it-work-on-a-tiny-speaker-and-how-loud-should-it-be">How do you make it work on a tiny speaker, and how loud should it be?</a></li><li><a href="#how-are-sonic-logos-tested">How are sonic logos tested?</a></li><li><a href="#what-is-an-earcon-and-how-is-it-different-from-an-auditory-icon">What is an earcon, and how is it different from an auditory icon?</a></li><li><a href="#how-do-you-design-a-sound-for-people-who-hear-differently">How do you design a sound for people who hear differently?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> A sonic logo starts with a written brief, goes through dozens or hundreds of candidates, and ends as a family of versions built around a few notes. Research backs some of the craft rules: people can place a familiar recording from a fifth of a second, sharp-then-fading tones annoy less than flat ones, and complicated melodies are easier to recognize but harder to sing.</p>
+<h3 id="how-do-you-make-a-sonic-logo">How do you make a sonic logo?<a class="anchor" href="#how-do-you-make-a-sonic-logo" aria-label="Link to this">#</a></h3>
+<p>You decide what the sound has to say, make far too many versions, and throw nearly all of them out. Take Netflix's "ta-dum." Its brief asked for a sound that would suit any genre, feel quirky rather than corporate and tell someone in the next room that something exciting was starting.<sup class="fn"><a href="#src-260" data-n="260">260</a></sup> Todd Yellin of Netflix also wanted it done in about three seconds, with tension and release.<sup class="fn"><a href="#src-150" data-n="150">150</a></sup></p>
+<p>The team began with 20 to 30 options, sorted into music, sound effects and mixtures of the two. A goat was in the running for a while. A bubbly, watery candidate fell when listeners kept describing it as "confused."<sup class="fn"><a href="#src-150" data-n="150">150</a></sup></p>
+<p>The winner was built from objects. Sound designer Lon Bender knocked his wedding ring on a cabinet, then thickened it with a slowed-down anvil and muted hits.<sup class="fn"><a href="#src-150" data-n="150">150</a></sup> It was short and had no payoff, so his colleague Charlie Campagna added a reversed electric guitar phrase he had recorded roughly two decades before.<sup class="fn"><a href="#src-261" data-n="261">261</a></sup> <a href="/brands/">The brands chapter</a> has more on Netflix and its neighbors.</p>
+<h3 id="what-goes-into-the-brief">What goes into the brief?<a class="anchor" href="#what-goes-into-the-brief" aria-label="Link to this">#</a></h3>
+<p>Usually a personality, a place where the sound will play and a limit on its length. The personality part tends to arrive as adjectives. Microsoft's Xbox 360 brief was more useful than most: move away from science fiction, appeal beyond 14-year-old boys, suggest that people power the machine, and leave a two-second piece that marketing could lift out.<sup class="fn"><a href="#src-118" data-n="118">118</a></sup></p>
+<p>Agencies have tried to put numbers on the adjectives. MassiveMusic had about 500,000 consumers rate more than 300 tracks against 85 brand values, then fed the results into a tool that gives its composers a starting point.<sup class="fn"><a href="#src-260" data-n="260">260</a></sup> Samsung polled its own people: around 900 design staff compared draft tunes before the company settled on the six notes of "Over the Horizon."<sup class="fn"><a href="#src-262" data-n="262">262</a></sup></p>
+<h3 id="how-long-should-a-sonic-logo-be">How long should a sonic logo be?<a class="anchor" href="#how-long-should-a-sonic-logo-be" aria-label="Link to this">#</a></h3>
+<p>The ones with published lengths mostly run from about one second to four, depending on where the sound sits. An ad can spare three seconds. <a href="/now/">A checkout</a> can't.</p>
+<table>
+<thead>
+<tr>
+<th>Sound</th>
+<th>Length</th>
+<th>Where it plays</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mastercard melody</td>
+<td>30 seconds</td>
+<td>The full theme everything else is cut from<sup class="fn"><a href="#src-263" data-n="263">263</a></sup></td>
+</tr>
+<tr>
+<td>Windows Vista startup</td>
+<td>4 seconds</td>
+<td>Power-on<sup class="fn"><a href="#src-104" data-n="104">104</a></sup></td>
+</tr>
+<tr>
+<td>Netflix "ta-dum"</td>
+<td>About 4 seconds</td>
+<td>Before a show<sup class="fn"><a href="#src-150" data-n="150">150</a></sup></td>
+</tr>
+<tr>
+<td>Mastercard signature</td>
+<td>3 seconds</td>
+<td>End of an ad<sup class="fn"><a href="#src-263" data-n="263">263</a></sup></td>
+</tr>
+<tr>
+<td>Google "Super G"</td>
+<td>Under 1.5 seconds</td>
+<td>Brand sound, first on the 2016 Pixel<sup class="fn"><a href="#src-264" data-n="264">264</a></sup></td>
+</tr>
+<tr>
+<td>Mastercard acceptance</td>
+<td>1.3 or 1.6 seconds</td>
+<td>After a payment<sup class="fn"><a href="#src-265" data-n="265">265</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-263" data-n="263">263</a></sup></td>
+</tr>
+<tr>
+<td>Interface sounds, in Microsoft's old desktop guide</td>
+<td>Under 1 second</td>
+<td>Alerts and feedback<sup class="fn"><a href="#src-266" data-n="266">266</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>Streaming pushed things shorter. Dallas Taylor, host of the podcast Twenty Thousand Hertz, argues that people who click play want an immediate effect and tune out anything long.<sup class="fn"><a href="#src-261" data-n="261">261</a></sup></p>
+<p>Very short sounds still carry plenty. In a 1999 experiment, 100 students matched clips of five hit songs to their titles. With 200 milliseconds to go on, they averaged 3.45 right out of five; at 100 milliseconds it was 1.70, still better than guessing.<sup class="fn"><a href="#src-267" data-n="267">267</a></sup> Played backward, or with the high frequencies removed, the 100-millisecond clips became unidentifiable.<sup class="fn"><a href="#src-268" data-n="268">268</a></sup> With no time for a tune, the listeners were going by the texture of the record.</p>
+<h3 id="how-many-notes-should-it-have-and-which-ones">How many notes should it have, and which ones?<a class="anchor" href="#how-many-notes-should-it-have-and-which-ones" aria-label="Link to this">#</a></h3>
+<p>There's no fixed number. One 2012 study tried three-, six- and nine-note logos on an invented bread brand, and people offered to pay most when they heard six.<sup class="fn"><a href="#src-269" data-n="269">269</a></sup> Intel's has five notes.<sup class="fn"><a href="#src-270" data-n="270">270</a></sup> Mastercard's payment sound has six.<sup class="fn"><a href="#src-265" data-n="265">265</a></sup></p>
+<p>In a study published in 2026, researchers played 90 commercial sonic logos to 1,860 people and measured two kinds of memory: whether they could tell they had heard one before, and whether they could sing it back. More complex melodies were recognized more reliably and sung less accurately. The authors conclude that each kind of memory leans on different parts of a melody.<sup class="fn"><a href="#src-16" data-n="16">16</a></sup></p>
+<p>What the notes suggest has been tested on a smaller scale:</p>
+<ul>
+<li><strong>Direction.</strong> A 2019 experiment played 54 students 18 versions of a three-second logo. Falling pitch came across as simpler and more down-to-earth, and logos that faded up were rated more pleasant than ones that faded down. Speed barely mattered. The author called the results far from conclusive.<sup class="fn"><a href="#src-271" data-n="271">271</a></sup></li>
+<li><strong>Major or minor.</strong> In a 2018 master's thesis with 324 usable responses, an invented coffee brand seemed worth more with a sad logo (3.58 euros a pack against 3.25), though the happy one scored higher on intention to buy.<sup class="fn"><a href="#src-269" data-n="269">269</a></sup></li>
+<li><strong>Instrument.</strong> Studies have linked piano with sophistication and synth bass with ruggedness. A popular finding that low pitch makes a sandwich seem bigger has been hard to repeat.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></li>
+</ul>
+<p>Pitch may stick better than people expect. In 1994, 46 Stanford students were asked to sing a pop song they knew well; of the 43 who finished both tries, 40 percent hit the exact original pitch at least once.<sup class="fn"><a href="#src-272" data-n="272">272</a></sup></p>
+<h3 id="does-a-familiar-sound-make-people-choose-a-brand">Does a familiar sound make people choose a brand?<a class="anchor" href="#does-a-familiar-sound-make-people-choose-a-brand" aria-label="Link to this">#</a></h3>
+<p>A little. Across two experiments with 486 people, brands paired with music the listeners recognized were picked about 6 percent more often.<sup class="fn"><a href="#src-273" data-n="273">273</a></sup> Liking the music mattered roughly twice as much as recognizing it, and when people strongly disliked it the benefit vanished.<sup class="fn"><a href="#src-274" data-n="274">274</a></sup></p>
+<p>In a study summarized in a 2020 conference abstract, simply having a four-second logo, happy or sad, shifted how people saw a brand's customer service.<sup class="fn"><a href="#src-275" data-n="275">275</a></sup> Larger claims about sales and brand value come from market research firms such as Ipsos and Veritonic.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<h3 id="why-are-some-sounds-so-annoying">Why are some sounds so annoying?<a class="anchor" href="#why-are-some-sounds-so-annoying" aria-label="Link to this">#</a></h3>
+<p>Pitch and shape are two big reasons. Newcastle University researchers had 13 volunteers rate 74 sounds while a scanner watched their brains, and found that energy between about 2,000 and 5,000 Hz, where human ears are most sensitive, was heard as unpleasant. A knife on a bottle came out worst, followed by a fork on a glass and chalk on a blackboard. Applause and a baby laughing were among the least unpleasant.<sup class="fn"><a href="#src-276" data-n="276">276</a></sup></p>
+<p>Shape means attack and decay, how a sound arrives and leaves. A struck bell starts sharply and fades. A basic electronic beep switches on, holds and switches off. Researchers call the first shape percussive and the second flat.<sup class="fn"><a href="#src-277" data-n="277">277</a></sup></p>
+<p>In two experiments published in 2022, percussive tones were rated less annoying than flat ones and were also easier to detect.<sup class="fn"><a href="#src-278" data-n="278">278</a></sup> Later work on medical alarms borrowed the profile of a concert triangle, and some of those tones were both less annoying and easier to detect than the standard ones.<sup class="fn"><a href="#src-279" data-n="279">279</a></sup> City sirens and public alerts are another trade, covered at <a href="https://alarm.cold.fyi/">alarm.cold.fyi</a>.</p>
+<p>A bad attack can sink a logo. When Instagram introduced a sonic logo in 2024, Brian Scherman, a creative production head at the music company Songtradr, wrote that its opening kick drum lost its low end on a phone and came out as a startling click. He also warned that stuttering, glitchy sounds suggest a malfunction even over a major chord. His fix was a warm chord that begins small and opens wide.<sup class="fn"><a href="#src-280" data-n="280">280</a></sup></p>
+<h3 id="how-do-you-make-it-work-on-a-tiny-speaker-and-how-loud-should-it-be">How do you make it work on a tiny speaker, and how loud should it be?<a class="anchor" href="#how-do-you-make-it-work-on-a-tiny-speaker-and-how-loud-should-it-be" aria-label="Link to this">#</a></h3>
+<p>Keep the important notes out of the bass, and check the result on real phones. Measurements of four handsets found all of them losing level from about 1 kHz downward.<sup class="fn"><a href="#src-281" data-n="281">281</a></sup> A bass note can still be suggested by adding harmonics higher up, which the ear reads as the missing low end. Stereo tricks are risky too, since many small speakers are mono or close to it.<sup class="fn"><a href="#src-282" data-n="282">282</a></sup></p>
+<p>Microsoft's guide for Windows 7-era programs set its target at 600 Hz to 2 kHz, on the grounds that low sounds travel farther, are harder to locate and can alarm people.<sup class="fn"><a href="#src-266" data-n="266">266</a></sup></p>
+<p>Better speakers change the answer. Google based the ChromeOS charging sound on a Pixel phone's fade-in piano chord, G major, then rebuilt it with more low end for laptops and added a dusting of white noise the designers call "sparkle dust."<sup class="fn"><a href="#src-283" data-n="283">283</a></sup> The original Xbox was left in plain stereo even though the console could do surround, because many home receivers go silent for two or three seconds while they switch modes.<sup class="fn"><a href="#src-116" data-n="116">116</a></sup></p>
+<p>Loudness follows frequency of use: about level with everything else on the machine, and softer the more often it plays. Microsoft's guide lets important events sit slightly above the normal level and puts branding sounds slightly below. It adds: "The ideal sound effect is one that users barely notice, but they would miss if it were absent."<sup class="fn"><a href="#src-266" data-n="266">266</a></sup></p>
+<p>Then there's repetition. Microsoft expected Vista's sounds, the e-mail alert among them, to be played trillions of times, and a major worry was a startup sound that would grate.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup> At the same company, Matthew Bennett made more than 900 versions of one Windows 10 calendar alert. Bennett's first principle: "do no harm."<sup class="fn"><a href="#src-284" data-n="284">284</a></sup> Google's sound team treats silence as part of the design and gives frequent actions the quietest feedback.<sup class="fn"><a href="#src-264" data-n="264">264</a></sup></p>
+<h3 id="how-are-sonic-logos-tested">How are sonic logos tested?<a class="anchor" href="#how-are-sonic-logos-tested" aria-label="Link to this">#</a></h3>
+<p>Mostly by playing one to strangers and asking what comes to mind. Netflix ran a blind survey of thousands of people, each hearing a single candidate. The top association for the winner was "movie." Yellin's 10-year-old daughter also chose it from the final five without hesitating.<sup class="fn"><a href="#src-150" data-n="150">150</a></sup></p>
+<p>Time does some of the testing. Vista's four seconds took 18 months, and Steve Ball, a program manager on the project, saw the benefit: "We had time to live with the music."<sup class="fn"><a href="#src-108" data-n="108">108</a></sup></p>
+<p>After approval comes the family. Mastercard spent two years on its melody and offers agencies about 300 versions of it.<sup class="fn"><a href="#src-265" data-n="265">265</a></sup> Instruments, vocals and style change to suit the place.<sup class="fn"><a href="#src-263" data-n="263">263</a></sup></p>
+<h3 id="what-is-an-earcon-and-how-is-it-different-from-an-auditory-icon">What is an earcon, and how is it different from an auditory icon?<a class="anchor" href="#what-is-an-earcon-and-how-is-it-different-from-an-auditory-icon" aria-label="Link to this">#</a></h3>
+<p>An earcon is an abstract musical signal; an auditory icon is a recording or imitation of a real thing.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-285" data-n="285">285</a></sup> A rising two-note chime for "connected" is an earcon. A crunch of paper for "deleted" is an auditory icon.</p>
+<p>The journal Human-Computer Interaction carried papers on each in 1989. Blattner, Sumikawa and Greenberg defined earcons as "non-verbal audio messages" built from short rhythmic patterns of pitch.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> William Gaver described the SonicFinder, an interface he had built at Apple in which everyday sounds stood for computer events.<sup class="fn"><a href="#src-285" data-n="285">285</a></sup></p>
+<p>Stephen Brewster's group then tested which earcons people could learn. Musical instrument timbres beat simple tones, rhythm helped, and pitch by itself was hard to use. After the sounds were redesigned, recognition of an earcon's type, which was signaled by rhythm, rose from 49.1 percent to 86.6 percent, and trained musicians had no real advantage.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> His guidelines keep pitches above 125 to 150 Hz and below 5 kHz, leave a 0.1-second gap between consecutive earcons and avoid notes shorter than 0.0825 seconds except in very simple signals.<sup class="fn"><a href="#src-286" data-n="286">286</a></sup></p>
+<p>For phone notifications, real-world sounds have the edge. A four-stage study in 2009 found auditory icons easier to understand, learn and remember than earcons, and better liked.<sup class="fn"><a href="#src-287" data-n="287">287</a></sup></p>
+<h3 id="how-do-you-design-a-sound-for-people-who-hear-differently">How do you design a sound for people who hear differently?<a class="anchor" href="#how-do-you-design-a-sound-for-people-who-hear-differently" aria-label="Link to this">#</a></h3>
+<p>Never let the sound carry the message alone, and don't put the information only in the highest frequencies. In the United States, disabling hearing loss affects about 5 percent of adults aged 45 to 54, 22 percent of those 65 to 74 and 55 percent of those 75 and over.<sup class="fn"><a href="#src-288" data-n="288">288</a></sup> Microsoft's guide says sound should back up something visible.<sup class="fn"><a href="#src-266" data-n="266">266</a></sup></p>
+<p>Sound can also get in the way. Web accessibility rules require a way to pause, stop or turn down any audio that starts by itself and lasts more than three seconds, because it can drown out a screen reader.<sup class="fn"><a href="#src-289" data-n="289">289</a></sup> A two-second logo slips under that limit.</p>
+<p>For people who can't see the screen, a short sound can be the cue that a machine is ready. Users with impaired vision were part of the reason <a href="/startup/">Windows got its startup sound back</a>.<sup class="fn"><a href="#src-106" data-n="106">106</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>How long is a sonic logo?</dt><dd>Many run from about one to four seconds. Mastercard uses three seconds at the end of an ad and under two after a payment.</dd><dt>What is the difference between an earcon and an auditory icon?</dt><dd>An earcon is an abstract musical signal. An auditory icon is an everyday sound used to stand for a computer event.</dd><dt>What makes a sound annoying?</dt><dd>In one study, energy between about 2,000 and 5,000 Hz was heard as unpleasant. Tones that hold steady and stop are also rated more annoying than tones that fade like a struck bell.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=chime.cold.fyi%20-%20design">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/doors/"><span>Previous</span>Doorbells, clocks and elevators</a><a class="nx" href="/ownership/"><span>Next</span>Can you own a sound?</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-1" value="1"><a href="https://ora.ox.ac.uk/objects/uuid:a3db49b9-75e6-41c9-b31e-586b4f76b605/files/rt148fj539" rel="noopener" target="_blank">Psychology &amp; Marketing: Sonic branding: A narrative review at the intersection of art and science</a></li><li id="src-11" value="11"><a href="https://www.dcs.gla.ac.uk/~stephen/papers/CHI93.PDF" rel="noopener" target="_blank">University of York: An Evaluation of Earcons for Use in Auditory Human-Computer Interfaces</a></li><li id="src-16" value="16"><a href="https://www.repository.cam.ac.uk/items/903c50f3-6d66-4721-af94-7c037073b139" rel="noopener" target="_blank">University of Cambridge repository: The Recall and Recognition of Sonic Logos</a></li><li id="src-104" value="104"><a href="https://www.cbsnews.com/news/how-microsoft-chose-new-windows-sounds" rel="noopener" target="_blank">CBS News: How Microsoft Chose New Windows Sounds</a></li><li id="src-106" value="106"><a href="https://www.20k.org/episodes/windowslogonwav" rel="noopener" target="_blank">Twenty Thousand Hertz: Why Windows Got Rid of Startup Sounds</a></li><li id="src-108" value="108"><a href="https://redmondmag.com/articles/2006/11/13/long-process-leads-to-short-vista-sound.aspx" rel="noopener" target="_blank">Redmond Magazine: Long Process Leads to Short Vista Sound</a></li><li id="src-116" value="116"><a href="https://gamedeveloper.com/audio/designing-the-boot-sound-for-the-original-xbox" rel="noopener" target="_blank">Game Developer: Designing the Boot Sound for the Original Xbox</a></li><li id="src-118" value="118"><a href="https://www.20k.org/episodes/xboxstartupsound" rel="noopener" target="_blank">Twenty Thousand Hertz: The Xbox Startup Sound: Crafting a console classic</a></li><li id="src-150" value="150"><a href="https://www.20k.org/episodes/netflix" rel="noopener" target="_blank">Twenty Thousand Hertz: Tudum! The story behind the Netflix sound</a></li><li id="src-260" value="260"><a href="https://wepresent.wetransfer.com/stories/sonic-branding-the-power-of-sound" rel="noopener" target="_blank">WePresent: Make some noise: The art of capturing a brand&#x27;s identity through sound</a></li><li id="src-261" value="261"><a href="https://www.marketplace.org/story/2022/01/03/the-strategy-behind-sonic-logos-like-netflixs-startup-chime" rel="noopener" target="_blank">Marketplace: The strategy behind sonic logos, like Netflix&#x27;s startup chime</a></li><li id="src-262" value="262"><a href="https://news.samsung.com/global/over-the-horizon-the-evolution-of-the-samsung-galaxy-brand-sound" rel="noopener" target="_blank">Samsung Newsroom: Over the Horizon: The Evolution of the Samsung Galaxy Brand Sound</a></li><li id="src-263" value="263"><a href="https://www.mastercard.com/news/perspectives/2024/inside-the-science-and-success-of-sound/" rel="noopener" target="_blank">Mastercard: Inside the science - and success - of sound</a></li><li id="src-264" value="264"><a href="https://design.google/library/ux-sound-haptic-material-design" rel="noopener" target="_blank">Google Design: Good Vibrations</a></li><li id="src-265" value="265"><a href="https://www.marketingbrew.com/stories/2022/10/17/inside-mastercard-s-10-layer-sonic-branding-plan" rel="noopener" target="_blank">Marketing Brew: Inside Mastercard&#x27;s &#x27;10-layer&#x27; sonic branding plan</a></li><li id="src-266" value="266"><a href="https://learn.microsoft.com/en-us/windows/win32/uxguide/vis-sound?redirectedfrom=MSDN" rel="noopener" target="_blank">Microsoft Learn: Sound - Win32 apps</a></li><li id="src-267" value="267"><a href="https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergPB%26R1999.pdf" rel="noopener" target="_blank">Psychonomic Bulletin &amp; Review: Name that tune (full text)</a></li><li id="src-268" value="268"><a href="https://experts.mcmaster.ca/scholarly-works/1532781" rel="noopener" target="_blank">McMaster Experts: Name that tune: Identifying popular recordings from brief excerpts</a></li><li id="src-269" value="269"><a href="https://core.ac.uk/download/161847777.pdf" rel="noopener" target="_blank">Universidade Catolica Portuguesa: The Price of Music: How Sonic Logos influence the Willingness to Pay</a></li><li id="src-270" value="270"><a href="https://intel.com/content/www/us/en/support/articles/000015030.html" rel="noopener" target="_blank">Intel Support: What Is the History of Intel&#x27;s Signature Sound?</a></li><li id="src-271" value="271"><a href="https://www.redalyc.org/journal/5115/511560299009/html" rel="noopener" target="_blank">Anuario Electronico de Estudios en Comunicacion Social Disertaciones: Sonic logos: An Experimental Design on Sound Features and Brand Personality</a></li><li id="src-272" value="272"><a href="https://web-archive.southampton.ac.uk/cogprints.org/643/1/pitch.HTM" rel="noopener" target="_blank">Perception &amp; Psychophysics: Absolute memory for musical pitch: Evidence from the production of learned melodies</a></li><li id="src-273" value="273"><a href="https://research.gold.ac.uk/id/eprint/31725" rel="noopener" target="_blank">Goldsmiths Research Online: I&#x27;ve heard that brand before: the role of music recognition on consumer choice</a></li><li id="src-274" value="274"><a href="https://ora.ox.ac.uk/objects/uuid:88dcfb79-273d-4098-8189-4678ef0f1050/files/rsj139272j" rel="noopener" target="_blank">International Journal of Advertising: I&#x27;ve heard that brand before (full text)</a></li><li id="src-275" value="275"><a href="https://digitalcommons.uri.edu/cba_facpubs/493" rel="noopener" target="_blank">University of Rhode Island: The Impact of Sonic Logos on Brand Perceptions: An Abstract</a></li><li id="src-276" value="276"><a href="https://www.ncl.ac.uk/press/articles/archive/2012/10/nastynoiseswhydowerecoilatunpleasantsounds.html" rel="noopener" target="_blank">Newcastle University Press Office: Nasty noises: why do we recoil at unpleasant sounds?</a></li><li id="src-277" value="277"><a href="https://link.springer.com/10.1038/s41598-020-63132-2" rel="noopener" target="_blank">Scientific Reports: On the generalization of tones: A detailed exploration of non-speech auditory perception stimuli</a></li><li id="src-278" value="278"><a href="https://www.pubmed.gov/36658020/" rel="noopener" target="_blank">British Journal of Anaesthesia (PubMed): Improving detectability of auditory interfaces for medical alarms through temporal variation in amplitude envelope</a></li><li id="src-279" value="279"><a href="https://experts.mcmaster.ca/scholarly-works/3824154" rel="noopener" target="_blank">McMaster Experts: Musical timbre with varied amplitude envelope improves efficacy in auditory alarms</a></li><li id="src-280" value="280"><a href="https://www.creativebloq.com/design/branding/what-brands-can-learn-from-instagrams-new-sonic-logo-where-did-it-go-wrong" rel="noopener" target="_blank">Creative Bloq: What brands can learn from Instagram&#x27;s new sonic logo: where did it go wrong?</a></li><li id="src-281" value="281"><a href="https://audiokinetic.com/en/blog/loudness-and-frequency-response-on-popular-smart-phones" rel="noopener" target="_blank">Audiokinetic: Loudness and frequency response on popular smart phones</a></li><li id="src-282" value="282"><a href="https://www.soundonsound.com/techniques/mixing-mobile?amp" rel="noopener" target="_blank">Sound on Sound: Mixing For Mobile</a></li><li id="src-283" value="283"><a href="https://blog.google/products/chromebooks/google-chromeos-charging-sound/" rel="noopener" target="_blank">Google: Hear that? How we developed the charging sound for ChromeOS</a></li><li id="src-284" value="284"><a href="https://blogs.windows.com/windowsexperience/2018/08/28/story-labs-how-microsofts-matthew-bennett-cuts-through-noise-to-create-a-sound-world/" rel="noopener" target="_blank">Windows Experience Blog: Story Labs: How Microsoft&#x27;s Matthew Bennett cuts through noise to create a &#x27;sound world&#x27;</a></li><li id="src-285" value="285"><a href="https://research.gold.ac.uk/id/eprint/15061" rel="noopener" target="_blank">Goldsmiths Research Online: The SonicFinder, An Interface That Uses Auditory Icons</a></li><li id="src-286" value="286"><a href="https://www.dcs.gla.ac.uk/~stephen/earcon_guidelines.shtml" rel="noopener" target="_blank">University of Glasgow: Earcon construction guidelines from the Glasgow Multimodal Interaction Group</a></li><li id="src-287" value="287"><a href="https://researchportal.bath.ac.uk/en/publications/auditory-icon-and-earcon-mobile-service-notifications-intuitivene/" rel="noopener" target="_blank">University of Bath: Auditory Icon and Earcon Mobile Service Notifications: Intuitiveness, Learnability, Memorability and Preference</a></li><li id="src-288" value="288"><a href="https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing" rel="noopener" target="_blank">NIDCD: Quick Statistics About Hearing, Balance, &amp; Dizziness</a></li><li id="src-289" value="289"><a href="https://www.w3.org/WAI/WCAG21/Understanding/audio-control.html" rel="noopener" target="_blank">W3C: Understanding Success Criterion 1.4.2: Audio Control</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://library.cold.fyi/">The Library</a> <span>- how library music works</span></li><li><a href="https://hold.cold.fyi/">The Hold</a> <span>- how hold music works</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any company, broadcaster, transit operator or brand named here. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 392 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=chime.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("chime-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["so", "#sounds"], ["st", "#startups"], ["me", "#melodies"], ["ma", "#marks"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the dinner chime: strike up to five bars to write a sound logo, choose a voice, ring it back */
+  var dc = $("dc");
+  if (dc) {
+    var bars = [].slice.call(dc.querySelectorAll(".dc-b")), vs = [].slice.call(dc.querySelectorAll(".dc-v")), cv = $("dc-cv"), g = cv.getContext("2d"), txt = $("dc-txt");
+    var NAMES = ["C", "D", "E", "F", "G", "A", "B", "C"], SEMI = [0, 2, 4, 5, 7, 9, 11, 12], MAX = 5;
+    var seq = [{k: 1, d: 0}, {k: 5, d: 260}, {k: 4, d: 200}, {k: 7, d: 260}], fresh = true, last = 0, voice = "bell", lit = -1, timers = [], ac = null, out = null, bus = null;
+    function ctx() {
+      if (!ac) {
+        ac = new (window.AudioContext || window.webkitAudioContext)(); out = ac.createDynamicsCompressor(); out.connect(ac.destination);
+      }
+      if (ac.state === "suspended") ac.resume();
+      if (!bus) { bus = ac.createGain(); bus.gain.value = .6; bus.connect(out); }
+    }
+    /* partial ratio, level, decay seconds */
+    var VOICES = {
+      bell: {w: "sine", p: [[1, .5, 1.9], [2.76, .2, .9], [5.4, .09, .4], [8.93, .04, .2]]},
+      glass: {w: "sine", p: [[1, .34, 1.1], [2, .16, .8], [3.01, .12, .5], [4.2, .05, .3]]},
+      brass: {w: "sawtooth", p: [[.5, .13, .8], [1, .13, .7], [1.006, .13, .7]], lp: 2400},
+      chip: {w: "square", p: [[1, .13, .22], [2, .05, .12]]}
+    };
+    function strike(k) {
+      try { ctx(); } catch (e) { return; }
+      var v = VOICES[voice], f = 523.25 * Math.pow(2, SEMI[k] / 12), t = ac.currentTime + .005, dst = bus;
+      if (v.lp) { var q = ac.createBiquadFilter(); q.type = "lowpass"; q.frequency.value = v.lp; q.connect(bus); dst = q; }
+      v.p.forEach(function (p) {
+        var o = ac.createOscillator(), e = ac.createGain(); o.type = v.w; o.frequency.value = f * p[0];
+        e.gain.setValueAtTime(0, t); e.gain.linearRampToValueAtTime(p[1], t + .006); e.gain.exponentialRampToValueAtTime(.0006, t + p[2]);
+        o.connect(e); e.connect(dst); o.start(t); o.stop(t + p[2] + .03);
+      });
+    }
+    function show(k) { var b = bars[k]; b.classList.remove("hit"); void b.offsetWidth; b.classList.add("hit"); }
+    function draw() {
+      var W = cv.width, H = cv.height, n = seq.length; g.clearRect(0, 0, W, H);
+      g.strokeStyle = "rgba(207,227,212,.16)"; g.lineWidth = 1;
+      for (var r = 0; r < 5; r++) { g.beginPath(); g.moveTo(0, 16 + r * 22); g.lineTo(W, 16 + r * 22); g.stroke(); }
+      if (n) {
+        var tot = 0, xs = seq.map(function (s, i) { tot += i ? s.d : 0; return tot; }), y = function (k) { return H - 16 - SEMI[k] / 12 * (H - 32); };
+        var x = function (i) { return n === 1 ? W / 2 : 40 + xs[i] / tot * (W - 80); };
+        g.strokeStyle = "#e6b84f"; g.lineWidth = 3; g.beginPath(); seq.forEach(function (s, i) { if (i) g.lineTo(x(i), y(s.k)); else g.moveTo(x(i), y(s.k)); }); g.stroke();
+        seq.forEach(function (s, i) { g.beginPath(); g.arc(x(i), y(s.k), i === lit ? 14 : 9, 0, 7); g.fillStyle = i === lit ? "#fff3cf" : "#e6b84f"; g.fill(); });
+        var ms = tot + 300;
+        txt.textContent = seq.map(function (s) { return NAMES[s.k]; }).join(" ") + " - " + n + (n === 1 ? " note" : " notes") + ", " + (ms / 1000).toFixed(1) + " seconds";
+      } else txt.textContent = "Strike a bar.";
+      $("dc-play").disabled = $("dc-clear").disabled = !n;
+    }
+    function hush() {
+      timers.forEach(clearTimeout); timers = []; lit = -1;
+      if (bus) { var old = bus; bus = null; old.gain.setTargetAtTime(0, ac.currentTime, .02); setTimeout(function () { old.disconnect(); }, 150); }
+    }
+    function ring() {
+      hush(); var at = 0;
+      seq.forEach(function (s, i) { at += i ? s.d : 0; timers.push(setTimeout(function () { lit = i; strike(s.k); show(s.k); draw(); }, at)); });
+      timers.push(setTimeout(function () { lit = -1; draw(); }, at + 420));
+      fresh = true;
+    }
+    bars.forEach(function (b, k) {
+      b.addEventListener("click", function () {
+        var now = performance.now();
+        if (timers.length) hush();
+        if (fresh || seq.length >= MAX) { seq = []; fresh = false; }
+        seq.push({k: k, d: seq.length ? Math.max(110, Math.min(700, now - last)) : 0}); last = now;
+        strike(k); show(k); draw();
+      });
+    });
+    vs.forEach(function (b) { b.addEventListener("click", function () { voice = b.getAttribute("data-v"); vs.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); if (seq.length) ring(); }); });
+    $("dc-play").addEventListener("click", ring);
+    $("dc-clear").addEventListener("click", function () { hush(); seq = []; fresh = false; draw(); });
+    document.addEventListener("visibilitychange", function () { if (document.hidden) { hush(); draw(); } });
+    draw();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do Japanese train stations play music?",
+  "a": "JR East introduced departure melodies at Shinjuku and Shibuya on March 11, 1989, to replace harsh bells. The railway says the tunes are meant to stop passengers from dashing onto trains.",
+  "section": "transit"
+ },
+ {
+  "q": "What are the notes of the SNCF jingle?",
+  "a": "C, G, A flat and E flat, sung without words by synthetic female voices. Michaël Boumendil composed it, and it has been in use since 2005.",
+  "section": "transit"
+ },
+ {
+  "q": "Why does the New York subway sound like Somewhere from West Side Story?",
+  "a": "It's a fluke, Jeff Hakner of Cooper Union told The New York Times in 2009. Inverters on R142 cars chop up the current for the motors, and the steel rings at frequencies that resemble the song's opening.",
+  "section": "transit"
+ },
+ {
+  "q": "What do the chimes on a plane mean?",
+  "a": "They are signals to the crew and vary by airline. On Qantas, one chime is a passenger call, a high-low pair is a call between crew, and three low chimes warn of turbulence.",
+  "section": "transit"
+ },
+ {
+  "q": "Why do electric cars make noise?",
+  "a": "A UN regulation and a US safety standard require it at low speed so pedestrians can hear them. The UN rule covers speeds up to 20 km/h and the US rule goes to 30 km/h.",
+  "section": "transit"
+ },
+ {
+  "q": "What is Slack's notification sound made of?",
+  "a": "A tongue coming off the roof of the mouth in a knocking pattern, and a thumb pulled through a toothbrush. Daniel Simmons made it for the video game Glitch.",
+  "section": "now"
+ },
+ {
+  "q": "What is the TikTok sound at the end of videos?",
+  "a": "A two-beat logo with a distorted 808 bass and a rising E major seventh, made with MassiveMusic and announced on June 8, 2023.",
+  "section": "now"
+ },
+ {
+  "q": "Can AI-generated sound logos be copyrighted?",
+  "a": "In the United States, prompts alone are not enough, according to the Copyright Office in January 2025. Human arrangement or modification of the output can be protected. This is general information and not legal advice.",
+  "section": "now"
+ }
+]

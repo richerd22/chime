@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1982-08",
+  "label": "Macintosh gets sampled sound",
+  "detail": "A redesign adds 8-bit samples, and Charlie Kellner suggests the averaging trick behind the first startup sound.",
+  "source_url": "https://www.mactrast.com/2012/08/amazing-apple-anecdote-the-evolution-of-the-boot-chime/amp/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1989",
+  "label": "Auditory icons",
+  "detail": "William Gaver's paper on the SonicFinder, built at Apple, appears in Human-Computer Interaction.",
+  "source_url": "https://research.gold.ac.uk/id/eprint/15061",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1991",
+  "label": "Quadra 700 chime",
+  "detail": "Jim Reekes's chord ships in the Quadra 700.",
+  "source_url": "https://99percentinvisible.org/episode/the-sizzle/transcript",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1992",
+  "label": "Windows says ta-da",
+  "detail": "Windows 3.1 brings the first proper Windows startup sound.",
+  "source_url": "https://20k.org/episodes/tadaitswindows",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1994",
+  "label": "PlayStation startup sound",
+  "detail": "Takafumi Fujisawa makes it after the prototype is built in spring.",
+  "source_url": "https://blog.playstation.com/2019/12/05/how-takafumi-fujisawa-created-the-original-playstations-startup-sound/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "1995",
+  "label": "Windows 95",
+  "detail": "Brian Eno's startup sound arrives with the new system.",
+  "source_url": "https://blogs.loc.gov/loc/2025/04/take-a-fast-car-to-the-2025-national-recording-registry/",
+  "era": "1970-1999"
+ },
+ {
+  "date": "2001",
+  "label": "Xbox",
+  "detail": "Brian Schmidt fits eight seconds of sound into about 25 KB.",
+  "source_url": "https://gamedeveloper.com/audio/designing-the-boot-sound-for-the-original-xbox",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006-11",
+  "label": "Vista's four chords",
+  "detail": "Microsoft settles on a four-second sound after 18 months.",
+  "source_url": "https://www.cbsnews.com/news/how-microsoft-chose-new-windows-sounds",
+  "era": "2000-now"
+ },
+ {
+  "date": "2012-12",
+  "label": "Apple's chime trademark",
+  "detail": "The US registration of the Mac startup chime is reported.",
+  "source_url": "https://www.macrumors.com/2012/12/12/apple-awarded-u-s-trademark-for-mac-startup-chime/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016-10",
+  "label": "MacBook Pro goes quiet",
+  "detail": "Apple's new laptop ships without the startup chime.",
+  "source_url": "https://fortune.com/2016/10/31/apple-macbook-pro-chime/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-06",
+  "label": "The chime returns",
+  "detail": "macOS Big Sur turns the Mac startup sound back on by default.",
+  "source_url": "https://www.macrumors.com/2020/06/23/macos-big-sur-brings-back-startup-chime/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025",
+  "label": "Windows 95 joins the registry",
+  "detail": "The Library of Congress adds Eno's sound to the National Recording Registry.",
+  "source_url": "https://blogs.loc.gov/loc/2025/04/take-a-fast-car-to-the-2025-national-recording-registry/",
+  "era": "2000-now"
+ }
+]
