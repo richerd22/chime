@@ -1,0 +1,113 @@
+{
+ "name": "The Chime",
+ "titles": {
+  "basics": "What a sound logo is, and why a few notes stick",
+  "brands": "Who made the Intel bong, THX Deep Note, Netflix ta-dum",
+  "broadcast": "NBC chimes, the BBC pips and TV idents",
+  "design": "How to design a sonic logo",
+  "doors": "Doorbells, Big Ben, elevators and microwave beeps",
+  "history": "Bells, bugles and post horns: signals before brands",
+  "now": "Sonic branding now: agencies, payments, TikTok, Slack",
+  "ownership": "Can you trademark a sound?",
+  "startup": "Mac, Windows and PlayStation startup sounds",
+  "transit": "Why trains and planes ding: departure melodies and chimes"
+ },
+ "noticed": [
+  [
+   "Ta-dum",
+   "/brands/#what-is-the-netflix-ta-dum-sound-made-of"
+  ],
+  [
+   "The plane dinged twice",
+   "/transit/#what-do-the-dings-on-a-plane-mean"
+  ],
+  [
+   "The dishwasher... no, the washer sang",
+   "/doors/#why-do-microwaves-beep-and-why-does-the-washer-play-schubert"
+  ],
+  [
+   "The elevator dinged once",
+   "/doors/#why-does-an-elevator-ding-once-or-twice"
+  ],
+  [
+   "The train plays a little song",
+   "/transit/#why-do-japanese-train-stations-play-melodies"
+  ],
+  [
+   "The theater shook before the movie",
+   "/brands/#who-made-the-thx-deep-note"
+  ],
+  [
+   "Dun-dun",
+   "/brands/#how-was-the-law-amp-order-dun-dun-made"
+  ],
+  [
+   "The Mac went bong",
+   "/startup/#who-created-the-mac-startup-chime-and-what-chord-is-it"
+  ],
+  [
+   "The modem screamed",
+   "/startup/#why-did-dial-up-modems-make-that-noise"
+  ],
+  [
+   "The doorbell goes ding-dong",
+   "/doors/#why-do-doorbells-go-ding-dong"
+  ],
+  [
+   "The subway hums a tune as it leaves",
+   "/transit/#why-do-some-trains-sing-when-they-pull-away"
+  ],
+  [
+   "Can they own three notes?",
+   "/ownership/#can-a-sound-be-a-trademark"
+  ]
+ ],
+ "headings": {
+  "design": {
+   "what-goes-into-the-brief": "What goes into a sonic logo brief?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "broadcast": [
+   {
+    "at": "where-did-the-nbc-chimes-come-from",
+    "name": "The Jingle",
+    "url": "https://jingle.cold.fyi/history/#what-did-the-nbc-chimes-have-to-do-with-station-ids",
+    "text": "What did the NBC chimes have to do with station IDs?"
+   }
+  ],
+  "transit": [
+   {
+    "at": "why-do-japanese-train-stations-play-melodies",
+    "name": "The Noise",
+    "url": "https://noise.cold.fyi/signals/#what-is-the-little-tune-before-a-train-leaves-in-japan",
+    "text": "What is the little tune before a train leaves in Japan?"
+   }
+  ],
+  "brands": [
+   {
+    "at": "where-does-the-nokia-tune-come-from",
+    "name": "The Ringtone",
+    "url": "https://ringtone.cold.fyi/nokia/#what-song-is-the-nokia-ringtone-from",
+    "text": "What song is the Nokia ringtone from?"
+   }
+  ],
+  "doors": [
+   {
+    "at": "what-song-does-big-ben-play",
+    "name": "The Announcer",
+    "url": "https://announcer.cold.fyi/clock/#what-was-the-first-speaking-clock",
+    "text": "What was the first speaking clock?"
+   }
+  ],
+  "startup": [
+   {
+    "at": "why-did-dial-up-modems-make-that-noise",
+    "name": "The Tape",
+    "url": "https://tape.cold.fyi/data/#why-did-loading-a-zx-spectrum-game-sound-like-that",
+    "text": "Why did loading a ZX Spectrum game sound like that?"
+   }
+  ]
+ }
+}
